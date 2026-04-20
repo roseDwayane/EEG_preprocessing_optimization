@@ -4,7 +4,7 @@
   "topic_original": "EEG-AutoPrep: A Multi-Agent LLM Framework for Automated EEG Preprocessing Pipeline Design via Conditional CASH Optimization — Integrating Data Inspection, Pipeline Architecting, and Reflective Critique for BCI Decoding",
   "topic_slug": "eeg-autoprep-llm-multi-agent",
   "timestamp": "2026-04-19T00:00:00+08:00",
-  "current_step": 3,
+  "current_step": 7,
   "pico": {
     "population": "EEG datasets for BCI decoding tasks (motor imagery, P300, SSVEP, ERP, emotion recognition); heterogeneous recording conditions across subjects, sessions, and hardware",
     "intervention": "Multi-agent LLM framework (EEG-AutoPrep) that automates EEG preprocessing pipeline design through (1) Data Inspection agent, (2) Pipeline Architect agent, and (3) Reflective Critique agent, formulated as a Conditional CASH (Combined Algorithm Selection and Hyperparameter) optimization problem",

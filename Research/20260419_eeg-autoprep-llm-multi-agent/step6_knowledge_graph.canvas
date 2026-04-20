@@ -1,0 +1,1530 @@
+{
+  "nodes": [
+    {
+      "id": "overview",
+      "type": "file",
+      "file": "Research/20260419_eeg-autoprep-llm-multi-agent/step6_sota_review.md",
+      "x": -600,
+      "y": -50,
+      "width": 700,
+      "height": 120,
+      "color": "6"
+    },
+    {
+      "id": "theme-1",
+      "type": "group",
+      "x": -900,
+      "y": 120,
+      "width": 480,
+      "height": 1530,
+      "label": "Expert-Designed EEG Preprocessing Pipelines / \u5c08\u5bb6\u8a2d\u8a08\u7684 EEG \u524d\u8655\u7406\u6d41\u7a0b"
+    },
+    {
+      "id": "BigdelyShamloEtAl2015",
+      "x": -840,
+      "y": 200,
+      "width": 360,
+      "height": 70,
+      "color": "5",
+      "type": "file",
+      "file": "Research/20260419_eeg-autoprep-llm-multi-agent/step5_full_text/BigdelyShamloEtAl2015.md"
+    },
+    {
+      "id": "MognonEtAl2011",
+      "x": -840,
+      "y": 285,
+      "width": 360,
+      "height": 70,
+      "color": "5",
+      "type": "file",
+      "file": "Research/20260419_eeg-autoprep-llm-multi-agent/step5_full_text/MognonEtAl2011.md"
+    },
+    {
+      "id": "NolanEtAl2010",
+      "x": -840,
+      "y": 370,
+      "width": 360,
+      "height": 70,
+      "color": "5",
+      "type": "file",
+      "file": "Research/20260419_eeg-autoprep-llm-multi-agent/step5_full_text/NolanEtAl2010.md"
+    },
+    {
+      "id": "WidmannEtAl2015",
+      "x": -840,
+      "y": 455,
+      "width": 360,
+      "height": 70,
+      "color": "5",
+      "type": "file",
+      "file": "Research/20260419_eeg-autoprep-llm-multi-agent/step5_full_text/WidmannEtAl2015.md"
+    },
+    {
+      "id": "GabardDurnamEtAl2018",
+      "x": -840,
+      "y": 540,
+      "width": 360,
+      "height": 70,
+      "color": "5",
+      "type": "text",
+      "text": "**GabardDurnamEtAl2018**\nThe Harvard Automated Processing Pipeline for Electroen (2018)"
+    },
+    {
+      "id": "ChangEtAl2018",
+      "x": -840,
+      "y": 625,
+      "width": 360,
+      "height": 70,
+      "color": "5",
+      "type": "text",
+      "text": "**ChangEtAl2018**\nEvaluation of Artifact Subspace Reconstruction for Auto (2018)"
+    },
+    {
+      "id": "TannerEtAl2015",
+      "x": -840,
+      "y": 710,
+      "width": 360,
+      "height": 70,
+      "color": "5",
+      "type": "file",
+      "file": "Research/20260419_eeg-autoprep-llm-multi-agent/step5_full_text/TannerEtAl2015.md"
+    },
+    {
+      "id": "Delorme2023",
+      "x": -840,
+      "y": 795,
+      "width": 360,
+      "height": 70,
+      "color": "5",
+      "type": "file",
+      "file": "Research/20260419_eeg-autoprep-llm-multi-agent/step5_full_text/Delorme2023.md"
+    },
+    {
+      "id": "KyriakiEtAl2024",
+      "x": -840,
+      "y": 880,
+      "width": 360,
+      "height": 70,
+      "color": "3",
+      "type": "file",
+      "file": "Research/20260419_eeg-autoprep-llm-multi-agent/step5_full_text/KyriakiEtAl2024.md"
+    },
+    {
+      "id": "PupEtAl2024",
+      "x": -840,
+      "y": 965,
+      "width": 360,
+      "height": 70,
+      "color": "5",
+      "type": "text",
+      "text": "**PupEtAl2024**\nThe more, the better? Evaluating the role of EEG prepro (2024)"
+    },
+    {
+      "id": "MutanenEtAl2018",
+      "x": -840,
+      "y": 1050,
+      "width": 360,
+      "height": 70,
+      "color": "5",
+      "type": "file",
+      "file": "Research/20260419_eeg-autoprep-llm-multi-agent/step5_full_text/MutanenEtAl2018.md"
+    },
+    {
+      "id": "MakowskiEtAl2021",
+      "x": -840,
+      "y": 1135,
+      "width": 360,
+      "height": 70,
+      "color": "5",
+      "type": "text",
+      "text": "**MakowskiEtAl2021**\nNeuroKit2: A Python toolbox for neurophysiological sign (2021)"
+    },
+    {
+      "id": "GuttmannFluryEtAl2025",
+      "x": -840,
+      "y": 1220,
+      "width": 360,
+      "height": 70,
+      "color": "5",
+      "type": "text",
+      "text": "**GuttmannFluryEtAl2025**\nDoes Re-referencing Matter? Large Laplacian Filter Opti (2025)"
+    },
+    {
+      "id": "KotheMakeig2013",
+      "x": -840,
+      "y": 1305,
+      "width": 360,
+      "height": 70,
+      "color": "5",
+      "type": "text",
+      "text": "**KotheMakeig2013**\nBCILAB: A Platform for Brain-Computer Interface Develop (2013)"
+    },
+    {
+      "id": "JasEtAl2018",
+      "x": -840,
+      "y": 1390,
+      "width": 360,
+      "height": 70,
+      "color": "5",
+      "type": "text",
+      "text": "**JasEtAl2018**\nA Reproducible MEG/EEG Group Study With the MNE Softwar (2018)"
+    },
+    {
+      "id": "NisoEtAl2022",
+      "x": -840,
+      "y": 1475,
+      "width": 360,
+      "height": 70,
+      "color": "3",
+      "type": "text",
+      "text": "**NisoEtAl2022**\nGood scientific practice in EEG and MEG research: Progr (2022)"
+    },
+    {
+      "id": "theme-2",
+      "type": "group",
+      "x": -300,
+      "y": 120,
+      "width": 480,
+      "height": 1105,
+      "label": "Deep-Learning Artifact Removal & EEG Foundation Models / \u6df1\u5ea6\u5b78\u7fd2\u507d\u5f71\u79fb\u9664\u8207 EEG \u57fa\u790e\u6a21\u578b"
+    },
+    {
+      "id": "ChuangEtAl2024",
+      "x": -240,
+      "y": 200,
+      "width": 360,
+      "height": 70,
+      "color": "2",
+      "type": "file",
+      "file": "Research/20260419_eeg-autoprep-llm-multi-agent/step5_full_text/ChuangEtAl2024.md"
+    },
+    {
+      "id": "ChenEtAl2024",
+      "x": -240,
+      "y": 285,
+      "width": 360,
+      "height": 70,
+      "color": "2",
+      "type": "text",
+      "text": "**ChenEtAl2024**\nEEGFormer: Towards Transferable and Interpretable Large (2024)"
+    },
+    {
+      "id": "LiuEtAl2026",
+      "x": -240,
+      "y": 370,
+      "width": 360,
+      "height": 70,
+      "color": "3",
+      "type": "text",
+      "text": "**LiuEtAl2026**\nEEG Foundation Models: Progresses, Benchmarking, and Op (2026)"
+    },
+    {
+      "id": "OuahidiEtAl2025",
+      "x": -240,
+      "y": 455,
+      "width": 360,
+      "height": 70,
+      "color": "2",
+      "type": "text",
+      "text": "**OuahidiEtAl2025**\nREVE: A Foundation Model for EEG -- Adapting to Any Set (2025)"
+    },
+    {
+      "id": "FoumaniEtAl2025",
+      "x": -240,
+      "y": 540,
+      "width": 360,
+      "height": 70,
+      "color": "2",
+      "type": "text",
+      "text": "**FoumaniEtAl2025**\nEEG-X: Device-Agnostic and Noise-Robust Foundation Mode (2025)"
+    },
+    {
+      "id": "GongEtAl2020",
+      "x": -240,
+      "y": 625,
+      "width": 360,
+      "height": 70,
+      "color": "2",
+      "type": "text",
+      "text": "**GongEtAl2020**\nDeep Learning in EEG: Advance of the Last Ten-Year Crit (2020)"
+    },
+    {
+      "id": "SarkarEtAl2025",
+      "x": -240,
+      "y": 710,
+      "width": 360,
+      "height": 70,
+      "color": "2",
+      "type": "text",
+      "text": "**SarkarEtAl2025**\nEEGReXferNet: A Lightweight Gen-AI Framework for EEG Su (2025)"
+    },
+    {
+      "id": "AquiluLlorensSoriaFrisch2025",
+      "x": -240,
+      "y": 795,
+      "width": 360,
+      "height": 70,
+      "color": "2",
+      "type": "text",
+      "text": "**AquiluLlorensSoriaFrisch2025**\nEEG Artifact Detection and Correction with Deep Autoenc (2025)"
+    },
+    {
+      "id": "TungEtAl2024",
+      "x": -240,
+      "y": 880,
+      "width": 360,
+      "height": 70,
+      "color": "2",
+      "type": "text",
+      "text": "**TungEtAl2024**\nA Hybrid Artificial Intelligence System for Automated E (2024)"
+    },
+    {
+      "id": "YuEtAl2021",
+      "x": -240,
+      "y": 965,
+      "width": 360,
+      "height": 70,
+      "color": "2",
+      "type": "text",
+      "text": "**YuEtAl2021**\nEmbedding Decomposition for Artifacts Removal in EEG Si (2021)"
+    },
+    {
+      "id": "TaghiBeyglouBagheri2023",
+      "x": -240,
+      "y": 1050,
+      "width": 360,
+      "height": 70,
+      "color": "2",
+      "type": "text",
+      "text": "**TaghiBeyglouBagheri2023**\nEOG Artifact Removal from Single and Multi-channel EEG  (2023)"
+    },
+    {
+      "id": "theme-3",
+      "type": "group",
+      "x": -900,
+      "y": 1770,
+      "width": 480,
+      "height": 850,
+      "label": "Deep-Learning BCI Decoders (Downstream Evaluation) / \u6df1\u5ea6\u5b78\u7fd2 BCI \u89e3\u78bc\u5668\uff08\u4e0b\u6e38\u8a55\u4f30\uff09"
+    },
+    {
+      "id": "SongEtAl2022",
+      "x": -840,
+      "y": 1850,
+      "width": 360,
+      "height": 70,
+      "color": "2",
+      "type": "text",
+      "text": "**SongEtAl2022**\nEEG Conformer: Convolutional Transformer for EEG Decodi (2022)"
+    },
+    {
+      "id": "DingEtAl2022",
+      "x": -840,
+      "y": 1935,
+      "width": 360,
+      "height": 70,
+      "color": "2",
+      "type": "text",
+      "text": "**DingEtAl2022**\nTSception: Capturing Temporal Dynamics and Spatial Asym (2022)"
+    },
+    {
+      "id": "LiuEtAl2025b",
+      "x": -840,
+      "y": 2020,
+      "width": 360,
+      "height": 70,
+      "color": "2",
+      "type": "text",
+      "text": "**LiuEtAl2025b**\nMIRepNet: A Pipeline and Foundation Model for EEG-Based (2025)"
+    },
+    {
+      "id": "ChenEtAl2023",
+      "x": -840,
+      "y": 2105,
+      "width": 360,
+      "height": 70,
+      "color": "3",
+      "type": "text",
+      "text": "**ChenEtAl2023**\nToward reliable signals decoding for electroencephalogr (2023)"
+    },
+    {
+      "id": "ZhangEtAl2021",
+      "x": -840,
+      "y": 2190,
+      "width": 360,
+      "height": 70,
+      "color": "2",
+      "type": "text",
+      "text": "**ZhangEtAl2021**\nEEG-Inception: An Accurate and Robust End-to-End Neural (2021)"
+    },
+    {
+      "id": "SalamiEtAl2022",
+      "x": -840,
+      "y": 2275,
+      "width": 360,
+      "height": 70,
+      "color": "2",
+      "type": "text",
+      "text": "**SalamiEtAl2022**\nEEG-ITNet: An Explainable Inception Temporal Convolutio (2022)"
+    },
+    {
+      "id": "GuEtAl2021",
+      "x": -840,
+      "y": 2360,
+      "width": 360,
+      "height": 70,
+      "color": "3",
+      "type": "text",
+      "text": "**GuEtAl2021**\nEEG-based Brain-Computer Interfaces (BCIs): A Survey of (2021)"
+    },
+    {
+      "id": "VrbuEtAl2022",
+      "x": -840,
+      "y": 2445,
+      "width": 360,
+      "height": 70,
+      "color": "3",
+      "type": "text",
+      "text": "**VrbuEtAl2022**\nPast, Present, and Future of EEG-Based BCI Applications (2022)"
+    },
+    {
+      "id": "theme-4",
+      "type": "group",
+      "x": -300,
+      "y": 1345,
+      "width": 480,
+      "height": 510,
+      "label": "Classical AutoML and CASH / \u53e4\u5178 AutoML \u8207 CASH"
+    },
+    {
+      "id": "FeurerEtAl2020",
+      "x": -240,
+      "y": 1425,
+      "width": 360,
+      "height": 70,
+      "color": "6",
+      "type": "file",
+      "file": "Research/20260419_eeg-autoprep-llm-multi-agent/step5_full_text/FeurerEtAl2020.md"
+    },
+    {
+      "id": "BischlEtAl2023",
+      "x": -240,
+      "y": 1510,
+      "width": 360,
+      "height": 70,
+      "color": "3",
+      "type": "text",
+      "text": "**BischlEtAl2023**\nHyperparameter optimization: Foundations, algorithms, b (2023)"
+    },
+    {
+      "id": "BaratchiEtAl2024",
+      "x": -240,
+      "y": 1595,
+      "width": 360,
+      "height": 70,
+      "color": "3",
+      "type": "text",
+      "text": "**BaratchiEtAl2024**\nAutomated machine learning: past, present and future (2024)"
+    },
+    {
+      "id": "VincentJidesh2023",
+      "x": -240,
+      "y": 1680,
+      "width": 360,
+      "height": 70,
+      "color": "6",
+      "type": "text",
+      "text": "**VincentJidesh2023**\nAn improved hyperparameter optimization framework for A (2023)"
+    },
+    {
+      "id": "theme-5",
+      "type": "group",
+      "x": -900,
+      "y": 2740,
+      "width": 480,
+      "height": 1190,
+      "label": "LLM-Agent Reasoning Mechanisms / LLM \u4ee3\u7406\u63a8\u7406\u6a5f\u5236"
+    },
+    {
+      "id": "YaoEtAl2022",
+      "x": -840,
+      "y": 2820,
+      "width": 360,
+      "height": 70,
+      "color": "6",
+      "type": "file",
+      "file": "Research/20260419_eeg-autoprep-llm-multi-agent/step5_full_text/YaoEtAl2022.md"
+    },
+    {
+      "id": "ShinnEtAl2023",
+      "x": -840,
+      "y": 2905,
+      "width": 360,
+      "height": 70,
+      "color": "6",
+      "type": "file",
+      "file": "Research/20260419_eeg-autoprep-llm-multi-agent/step5_full_text/ShinnEtAl2023.md"
+    },
+    {
+      "id": "WuEtAl2023",
+      "x": -840,
+      "y": 2990,
+      "width": 360,
+      "height": 70,
+      "color": "6",
+      "type": "text",
+      "text": "**WuEtAl2023**\nAutoGen: Enabling Next-Gen LLM Applications via Multi-A (2023)"
+    },
+    {
+      "id": "MadaanEtAl2023",
+      "x": -840,
+      "y": 3075,
+      "width": 360,
+      "height": 70,
+      "color": "6",
+      "type": "text",
+      "text": "**MadaanEtAl2023**\nSelf-Refine: Iterative Refinement with Self-Feedback (2023)"
+    },
+    {
+      "id": "WeiEtAl2022",
+      "x": -840,
+      "y": 3160,
+      "width": 360,
+      "height": 70,
+      "color": "6",
+      "type": "file",
+      "file": "Research/20260419_eeg-autoprep-llm-multi-agent/step5_full_text/WeiEtAl2022.md"
+    },
+    {
+      "id": "WangEtAl2024",
+      "x": -840,
+      "y": 3245,
+      "width": 360,
+      "height": 70,
+      "color": "3",
+      "type": "text",
+      "text": "**WangEtAl2024**\nA survey on large language model based autonomous agent (2024)"
+    },
+    {
+      "id": "YaoEtAl2023",
+      "x": -840,
+      "y": 3330,
+      "width": 360,
+      "height": 70,
+      "color": "6",
+      "type": "text",
+      "text": "**YaoEtAl2023**\nTree of Thoughts: Deliberate Problem Solving with Large (2023)"
+    },
+    {
+      "id": "DingEtAl2024",
+      "x": -840,
+      "y": 3415,
+      "width": 360,
+      "height": 70,
+      "color": "6",
+      "type": "text",
+      "text": "**DingEtAl2024**\nCYCLE: Learning to Self-Refine the Code Generation (2024)"
+    },
+    {
+      "id": "QuocEtAl2024",
+      "x": -840,
+      "y": 3500,
+      "width": 360,
+      "height": 70,
+      "color": "6",
+      "type": "text",
+      "text": "**QuocEtAl2024**\nAn Empirical Study on Self-correcting Large Language Mo (2024)"
+    },
+    {
+      "id": "TieEtAl2025",
+      "x": -840,
+      "y": 3585,
+      "width": 360,
+      "height": 70,
+      "color": "6",
+      "type": "text",
+      "text": "**TieEtAl2025**\nCan LLMs Correct Themselves? A Benchmark of Self-Correc (2025)"
+    },
+    {
+      "id": "KojimaEtAl2022",
+      "x": -840,
+      "y": 3670,
+      "width": 360,
+      "height": 70,
+      "color": "6",
+      "type": "text",
+      "text": "**KojimaEtAl2022**\nLarge Language Models are Zero-Shot Reasoners (2022)"
+    },
+    {
+      "id": "WangEtAl2022",
+      "x": -840,
+      "y": 3755,
+      "width": 360,
+      "height": 70,
+      "color": "6",
+      "type": "text",
+      "text": "**WangEtAl2022**\nSelf-Consistency Improves Chain of Thought Reasoning in (2022)"
+    },
+    {
+      "id": "theme-6",
+      "type": "group",
+      "x": -300,
+      "y": 1975,
+      "width": 480,
+      "height": 1445,
+      "label": "Agentic AutoML & ML-Engineering Frameworks / Agentic AutoML \u8207 ML \u5de5\u7a0b\u6846\u67b6"
+    },
+    {
+      "id": "ChiEtAl2024",
+      "x": -240,
+      "y": 2055,
+      "width": 360,
+      "height": 70,
+      "color": "2",
+      "type": "text",
+      "text": "**ChiEtAl2024**\nSELA: Tree-Search Enhanced LLM Agents for Automated Mac (2024)"
+    },
+    {
+      "id": "TriratEtAl2025",
+      "x": -240,
+      "y": 2140,
+      "width": 360,
+      "height": 70,
+      "color": "2",
+      "type": "file",
+      "file": "Research/20260419_eeg-autoprep-llm-multi-agent/step5_full_text/TriratEtAl2025.md"
+    },
+    {
+      "id": "FangEtAl2025",
+      "x": -240,
+      "y": 2225,
+      "width": 360,
+      "height": 70,
+      "color": "2",
+      "type": "text",
+      "text": "**FangEtAl2025**\nMLZero: A Multi-Agent System for End-to-end Machine Lea (2025)"
+    },
+    {
+      "id": "KulibabaEtAl2025",
+      "x": -240,
+      "y": 2310,
+      "width": 360,
+      "height": 70,
+      "color": "2",
+      "type": "text",
+      "text": "**KulibabaEtAl2025**\nKompeteAI: Accelerated Autonomous Multi-Agent System fo (2025)"
+    },
+    {
+      "id": "ChanEtAl2024",
+      "x": -240,
+      "y": 2395,
+      "width": 360,
+      "height": 70,
+      "color": "3",
+      "type": "text",
+      "text": "**ChanEtAl2024**\nMLE-bench: Evaluating Machine Learning Agents on Machin (2024)"
+    },
+    {
+      "id": "JiangEtAl2025",
+      "x": -240,
+      "y": 2480,
+      "width": 360,
+      "height": 70,
+      "color": "2",
+      "type": "file",
+      "file": "Research/20260419_eeg-autoprep-llm-multi-agent/step5_full_text/JiangEtAl2025.md"
+    },
+    {
+      "id": "HuangEtAl2023",
+      "x": -240,
+      "y": 2565,
+      "width": 360,
+      "height": 70,
+      "color": "3",
+      "type": "file",
+      "file": "Research/20260419_eeg-autoprep-llm-multi-agent/step5_full_text/HuangEtAl2023.md"
+    },
+    {
+      "id": "GuoEtAl2024",
+      "x": -240,
+      "y": 2650,
+      "width": 360,
+      "height": 70,
+      "color": "2",
+      "type": "file",
+      "file": "Research/20260419_eeg-autoprep-llm-multi-agent/step5_full_text/GuoEtAl2024.md"
+    },
+    {
+      "id": "XuEtAl2024",
+      "x": -240,
+      "y": 2735,
+      "width": 360,
+      "height": 70,
+      "color": "2",
+      "type": "text",
+      "text": "**XuEtAl2024**\nLarge Language Models Synergize with Automated Machine  (2024)"
+    },
+    {
+      "id": "YuanEtAl2025",
+      "x": -240,
+      "y": 2820,
+      "width": 360,
+      "height": 70,
+      "color": "2",
+      "type": "file",
+      "file": "Research/20260419_eeg-autoprep-llm-multi-agent/step5_full_text/YuanEtAl2025.md"
+    },
+    {
+      "id": "JiEtAl2025",
+      "x": -240,
+      "y": 2905,
+      "width": 360,
+      "height": 70,
+      "color": "2",
+      "type": "text",
+      "text": "**JiEtAl2025**\nAutoIAD: Manager-Driven Multi-Agent Collaboration for A (2025)"
+    },
+    {
+      "id": "MartinekEtAl2026",
+      "x": -240,
+      "y": 2990,
+      "width": 360,
+      "height": 70,
+      "color": "2",
+      "type": "text",
+      "text": "**MartinekEtAl2026**\nAgentomics: Agentic System for Biomedical ML Tasks (2026)"
+    },
+    {
+      "id": "ToledoEtAl2025",
+      "x": -240,
+      "y": 3075,
+      "width": 360,
+      "height": 70,
+      "color": "3",
+      "type": "text",
+      "text": "**ToledoEtAl2025**\nAI Research Agents for Machine Learning: Search, Explor (2025)"
+    },
+    {
+      "id": "LiuEtAl2025a",
+      "x": -240,
+      "y": 3160,
+      "width": 360,
+      "height": 70,
+      "color": "2",
+      "type": "text",
+      "text": "**LiuEtAl2025a**\nAutomating Data-Driven Modeling and Analysis for Engine (2025)"
+    },
+    {
+      "id": "YouEtAl2025",
+      "x": -240,
+      "y": 3245,
+      "width": 360,
+      "height": 70,
+      "color": "2",
+      "type": "text",
+      "text": "**YouEtAl2025**\nDatawiseAgent: Notebook-Centric LLM Agent Framework (2025)"
+    }
+  ],
+  "edges": [
+    {
+      "id": "edge-BigdelyShamloEtAl2015-MognonEtAl2011",
+      "fromNode": "BigdelyShamloEtAl2015",
+      "fromSide": "bottom",
+      "toNode": "MognonEtAl2011",
+      "toSide": "top",
+      "label": "cites (same theme)"
+    },
+    {
+      "id": "edge-BigdelyShamloEtAl2015-NolanEtAl2010",
+      "fromNode": "BigdelyShamloEtAl2015",
+      "fromSide": "bottom",
+      "toNode": "NolanEtAl2010",
+      "toSide": "top",
+      "label": "cites (same theme)"
+    },
+    {
+      "id": "edge-MognonEtAl2011-NolanEtAl2010",
+      "fromNode": "MognonEtAl2011",
+      "fromSide": "bottom",
+      "toNode": "NolanEtAl2010",
+      "toSide": "top",
+      "label": "cites (same theme)"
+    },
+    {
+      "id": "edge-WidmannEtAl2015-MognonEtAl2011",
+      "fromNode": "WidmannEtAl2015",
+      "fromSide": "bottom",
+      "toNode": "MognonEtAl2011",
+      "toSide": "top",
+      "label": "cites (same theme)"
+    },
+    {
+      "id": "edge-WidmannEtAl2015-NolanEtAl2010",
+      "fromNode": "WidmannEtAl2015",
+      "fromSide": "bottom",
+      "toNode": "NolanEtAl2010",
+      "toSide": "top",
+      "label": "cites (same theme)"
+    },
+    {
+      "id": "edge-GabardDurnamEtAl2018-BigdelyShamloEtAl2015",
+      "fromNode": "GabardDurnamEtAl2018",
+      "fromSide": "bottom",
+      "toNode": "BigdelyShamloEtAl2015",
+      "toSide": "top",
+      "label": "cites (same theme)"
+    },
+    {
+      "id": "edge-GabardDurnamEtAl2018-MognonEtAl2011",
+      "fromNode": "GabardDurnamEtAl2018",
+      "fromSide": "bottom",
+      "toNode": "MognonEtAl2011",
+      "toSide": "top",
+      "label": "cites (same theme)"
+    },
+    {
+      "id": "edge-ChangEtAl2018-BigdelyShamloEtAl2015",
+      "fromNode": "ChangEtAl2018",
+      "fromSide": "bottom",
+      "toNode": "BigdelyShamloEtAl2015",
+      "toSide": "top",
+      "label": "cites (same theme)"
+    },
+    {
+      "id": "edge-ChangEtAl2018-MognonEtAl2011",
+      "fromNode": "ChangEtAl2018",
+      "fromSide": "bottom",
+      "toNode": "MognonEtAl2011",
+      "toSide": "top",
+      "label": "cites (same theme)"
+    },
+    {
+      "id": "edge-TannerEtAl2015-MognonEtAl2011",
+      "fromNode": "TannerEtAl2015",
+      "fromSide": "bottom",
+      "toNode": "MognonEtAl2011",
+      "toSide": "top",
+      "label": "cites (same theme)"
+    },
+    {
+      "id": "edge-TannerEtAl2015-NolanEtAl2010",
+      "fromNode": "TannerEtAl2015",
+      "fromSide": "bottom",
+      "toNode": "NolanEtAl2010",
+      "toSide": "top",
+      "label": "cites (same theme)"
+    },
+    {
+      "id": "edge-ShinnEtAl2023-WeiEtAl2022",
+      "fromNode": "ShinnEtAl2023",
+      "fromSide": "bottom",
+      "toNode": "WeiEtAl2022",
+      "toSide": "top",
+      "label": "cites (same theme)"
+    },
+    {
+      "id": "edge-ShinnEtAl2023-YaoEtAl2022",
+      "fromNode": "ShinnEtAl2023",
+      "fromSide": "bottom",
+      "toNode": "YaoEtAl2022",
+      "toSide": "top",
+      "label": "cites (same theme)"
+    },
+    {
+      "id": "edge-WuEtAl2023-WeiEtAl2022",
+      "fromNode": "WuEtAl2023",
+      "fromSide": "bottom",
+      "toNode": "WeiEtAl2022",
+      "toSide": "top",
+      "label": "cites (same theme)"
+    },
+    {
+      "id": "edge-WuEtAl2023-YaoEtAl2022",
+      "fromNode": "WuEtAl2023",
+      "fromSide": "bottom",
+      "toNode": "YaoEtAl2022",
+      "toSide": "top",
+      "label": "cites (same theme)"
+    },
+    {
+      "id": "edge-ChiEtAl2024-YaoEtAl2022",
+      "fromNode": "ChiEtAl2024",
+      "fromSide": "right",
+      "toNode": "YaoEtAl2022",
+      "toSide": "left",
+      "label": "cross-theme cite"
+    },
+    {
+      "id": "edge-ChiEtAl2024-ShinnEtAl2023",
+      "fromNode": "ChiEtAl2024",
+      "fromSide": "right",
+      "toNode": "ShinnEtAl2023",
+      "toSide": "left",
+      "label": "cross-theme cite"
+    },
+    {
+      "id": "edge-TriratEtAl2025-YaoEtAl2022",
+      "fromNode": "TriratEtAl2025",
+      "fromSide": "right",
+      "toNode": "YaoEtAl2022",
+      "toSide": "left",
+      "label": "cross-theme cite"
+    },
+    {
+      "id": "edge-TriratEtAl2025-ShinnEtAl2023",
+      "fromNode": "TriratEtAl2025",
+      "fromSide": "right",
+      "toNode": "ShinnEtAl2023",
+      "toSide": "left",
+      "label": "cross-theme cite"
+    },
+    {
+      "id": "edge-FangEtAl2025-YaoEtAl2022",
+      "fromNode": "FangEtAl2025",
+      "fromSide": "right",
+      "toNode": "YaoEtAl2022",
+      "toSide": "left",
+      "label": "cross-theme cite"
+    },
+    {
+      "id": "edge-FangEtAl2025-ShinnEtAl2023",
+      "fromNode": "FangEtAl2025",
+      "fromSide": "right",
+      "toNode": "ShinnEtAl2023",
+      "toSide": "left",
+      "label": "cross-theme cite"
+    },
+    {
+      "id": "edge-KulibabaEtAl2025-YaoEtAl2022",
+      "fromNode": "KulibabaEtAl2025",
+      "fromSide": "right",
+      "toNode": "YaoEtAl2022",
+      "toSide": "left",
+      "label": "cross-theme cite"
+    },
+    {
+      "id": "edge-KulibabaEtAl2025-ShinnEtAl2023",
+      "fromNode": "KulibabaEtAl2025",
+      "fromSide": "right",
+      "toNode": "ShinnEtAl2023",
+      "toSide": "left",
+      "label": "cross-theme cite"
+    },
+    {
+      "id": "edge-ChanEtAl2024-YaoEtAl2022",
+      "fromNode": "ChanEtAl2024",
+      "fromSide": "right",
+      "toNode": "YaoEtAl2022",
+      "toSide": "left",
+      "label": "cross-theme cite"
+    },
+    {
+      "id": "edge-ChanEtAl2024-ShinnEtAl2023",
+      "fromNode": "ChanEtAl2024",
+      "fromSide": "right",
+      "toNode": "ShinnEtAl2023",
+      "toSide": "left",
+      "label": "cross-theme cite"
+    },
+    {
+      "id": "edge-JiangEtAl2025-YaoEtAl2022",
+      "fromNode": "JiangEtAl2025",
+      "fromSide": "right",
+      "toNode": "YaoEtAl2022",
+      "toSide": "left",
+      "label": "cross-theme cite"
+    },
+    {
+      "id": "edge-JiangEtAl2025-ShinnEtAl2023",
+      "fromNode": "JiangEtAl2025",
+      "fromSide": "right",
+      "toNode": "ShinnEtAl2023",
+      "toSide": "left",
+      "label": "cross-theme cite"
+    },
+    {
+      "id": "edge-HuangEtAl2023-YaoEtAl2022",
+      "fromNode": "HuangEtAl2023",
+      "fromSide": "right",
+      "toNode": "YaoEtAl2022",
+      "toSide": "left",
+      "label": "cross-theme cite"
+    },
+    {
+      "id": "edge-HuangEtAl2023-FeurerEtAl2020",
+      "fromNode": "HuangEtAl2023",
+      "fromSide": "right",
+      "toNode": "FeurerEtAl2020",
+      "toSide": "left",
+      "label": "cross-theme cite"
+    },
+    {
+      "id": "edge-MadaanEtAl2023-WeiEtAl2022",
+      "fromNode": "MadaanEtAl2023",
+      "fromSide": "bottom",
+      "toNode": "WeiEtAl2022",
+      "toSide": "top",
+      "label": "cites (same theme)"
+    },
+    {
+      "id": "edge-MadaanEtAl2023-YaoEtAl2022",
+      "fromNode": "MadaanEtAl2023",
+      "fromSide": "bottom",
+      "toNode": "YaoEtAl2022",
+      "toSide": "top",
+      "label": "cites (same theme)"
+    },
+    {
+      "id": "edge-ChuangEtAl2024-BigdelyShamloEtAl2015",
+      "fromNode": "ChuangEtAl2024",
+      "fromSide": "right",
+      "toNode": "BigdelyShamloEtAl2015",
+      "toSide": "left",
+      "label": "cross-theme cite"
+    },
+    {
+      "id": "edge-ChuangEtAl2024-MognonEtAl2011",
+      "fromNode": "ChuangEtAl2024",
+      "fromSide": "right",
+      "toNode": "MognonEtAl2011",
+      "toSide": "left",
+      "label": "cross-theme cite"
+    },
+    {
+      "id": "edge-Delorme2023-BigdelyShamloEtAl2015",
+      "fromNode": "Delorme2023",
+      "fromSide": "bottom",
+      "toNode": "BigdelyShamloEtAl2015",
+      "toSide": "top",
+      "label": "cites (same theme)"
+    },
+    {
+      "id": "edge-Delorme2023-MognonEtAl2011",
+      "fromNode": "Delorme2023",
+      "fromSide": "bottom",
+      "toNode": "MognonEtAl2011",
+      "toSide": "top",
+      "label": "cites (same theme)"
+    },
+    {
+      "id": "edge-KyriakiEtAl2024-BigdelyShamloEtAl2015",
+      "fromNode": "KyriakiEtAl2024",
+      "fromSide": "bottom",
+      "toNode": "BigdelyShamloEtAl2015",
+      "toSide": "top",
+      "label": "cites (same theme)"
+    },
+    {
+      "id": "edge-KyriakiEtAl2024-MognonEtAl2011",
+      "fromNode": "KyriakiEtAl2024",
+      "fromSide": "bottom",
+      "toNode": "MognonEtAl2011",
+      "toSide": "top",
+      "label": "cites (same theme)"
+    },
+    {
+      "id": "edge-PupEtAl2024-BigdelyShamloEtAl2015",
+      "fromNode": "PupEtAl2024",
+      "fromSide": "bottom",
+      "toNode": "BigdelyShamloEtAl2015",
+      "toSide": "top",
+      "label": "cites (same theme)"
+    },
+    {
+      "id": "edge-PupEtAl2024-MognonEtAl2011",
+      "fromNode": "PupEtAl2024",
+      "fromSide": "bottom",
+      "toNode": "MognonEtAl2011",
+      "toSide": "top",
+      "label": "cites (same theme)"
+    },
+    {
+      "id": "edge-GuoEtAl2024-YaoEtAl2022",
+      "fromNode": "GuoEtAl2024",
+      "fromSide": "right",
+      "toNode": "YaoEtAl2022",
+      "toSide": "left",
+      "label": "cross-theme cite"
+    },
+    {
+      "id": "edge-GuoEtAl2024-ShinnEtAl2023",
+      "fromNode": "GuoEtAl2024",
+      "fromSide": "right",
+      "toNode": "ShinnEtAl2023",
+      "toSide": "left",
+      "label": "cross-theme cite"
+    },
+    {
+      "id": "edge-XuEtAl2024-YaoEtAl2022",
+      "fromNode": "XuEtAl2024",
+      "fromSide": "right",
+      "toNode": "YaoEtAl2022",
+      "toSide": "left",
+      "label": "cross-theme cite"
+    },
+    {
+      "id": "edge-XuEtAl2024-ShinnEtAl2023",
+      "fromNode": "XuEtAl2024",
+      "fromSide": "right",
+      "toNode": "ShinnEtAl2023",
+      "toSide": "left",
+      "label": "cross-theme cite"
+    },
+    {
+      "id": "edge-YuanEtAl2025-YaoEtAl2022",
+      "fromNode": "YuanEtAl2025",
+      "fromSide": "right",
+      "toNode": "YaoEtAl2022",
+      "toSide": "left",
+      "label": "cross-theme cite"
+    },
+    {
+      "id": "edge-YuanEtAl2025-ShinnEtAl2023",
+      "fromNode": "YuanEtAl2025",
+      "fromSide": "right",
+      "toNode": "ShinnEtAl2023",
+      "toSide": "left",
+      "label": "cross-theme cite"
+    },
+    {
+      "id": "edge-MutanenEtAl2018-BigdelyShamloEtAl2015",
+      "fromNode": "MutanenEtAl2018",
+      "fromSide": "bottom",
+      "toNode": "BigdelyShamloEtAl2015",
+      "toSide": "top",
+      "label": "cites (same theme)"
+    },
+    {
+      "id": "edge-MutanenEtAl2018-MognonEtAl2011",
+      "fromNode": "MutanenEtAl2018",
+      "fromSide": "bottom",
+      "toNode": "MognonEtAl2011",
+      "toSide": "top",
+      "label": "cites (same theme)"
+    },
+    {
+      "id": "edge-BischlEtAl2023-FeurerEtAl2020",
+      "fromNode": "BischlEtAl2023",
+      "fromSide": "bottom",
+      "toNode": "FeurerEtAl2020",
+      "toSide": "top",
+      "label": "cites (same theme)"
+    },
+    {
+      "id": "edge-LiuEtAl2025b-SongEtAl2022",
+      "fromNode": "LiuEtAl2025b",
+      "fromSide": "bottom",
+      "toNode": "SongEtAl2022",
+      "toSide": "top",
+      "label": "cites (same theme)"
+    },
+    {
+      "id": "edge-LiuEtAl2025b-DingEtAl2022",
+      "fromNode": "LiuEtAl2025b",
+      "fromSide": "bottom",
+      "toNode": "DingEtAl2022",
+      "toSide": "top",
+      "label": "cites (same theme)"
+    },
+    {
+      "id": "edge-LiuEtAl2026-ChenEtAl2024",
+      "fromNode": "LiuEtAl2026",
+      "fromSide": "bottom",
+      "toNode": "ChenEtAl2024",
+      "toSide": "top",
+      "label": "cites (same theme)"
+    },
+    {
+      "id": "edge-OuahidiEtAl2025-ChenEtAl2024",
+      "fromNode": "OuahidiEtAl2025",
+      "fromSide": "bottom",
+      "toNode": "ChenEtAl2024",
+      "toSide": "top",
+      "label": "cites (same theme)"
+    },
+    {
+      "id": "edge-FoumaniEtAl2025-ChenEtAl2024",
+      "fromNode": "FoumaniEtAl2025",
+      "fromSide": "bottom",
+      "toNode": "ChenEtAl2024",
+      "toSide": "top",
+      "label": "cites (same theme)"
+    },
+    {
+      "id": "edge-MakowskiEtAl2021-BigdelyShamloEtAl2015",
+      "fromNode": "MakowskiEtAl2021",
+      "fromSide": "bottom",
+      "toNode": "BigdelyShamloEtAl2015",
+      "toSide": "top",
+      "label": "cites (same theme)"
+    },
+    {
+      "id": "edge-MakowskiEtAl2021-MognonEtAl2011",
+      "fromNode": "MakowskiEtAl2021",
+      "fromSide": "bottom",
+      "toNode": "MognonEtAl2011",
+      "toSide": "top",
+      "label": "cites (same theme)"
+    },
+    {
+      "id": "edge-GuttmannFluryEtAl2025-BigdelyShamloEtAl2015",
+      "fromNode": "GuttmannFluryEtAl2025",
+      "fromSide": "bottom",
+      "toNode": "BigdelyShamloEtAl2015",
+      "toSide": "top",
+      "label": "cites (same theme)"
+    },
+    {
+      "id": "edge-GuttmannFluryEtAl2025-MognonEtAl2011",
+      "fromNode": "GuttmannFluryEtAl2025",
+      "fromSide": "bottom",
+      "toNode": "MognonEtAl2011",
+      "toSide": "top",
+      "label": "cites (same theme)"
+    },
+    {
+      "id": "edge-WangEtAl2024-WeiEtAl2022",
+      "fromNode": "WangEtAl2024",
+      "fromSide": "bottom",
+      "toNode": "WeiEtAl2022",
+      "toSide": "top",
+      "label": "cites (same theme)"
+    },
+    {
+      "id": "edge-WangEtAl2024-YaoEtAl2022",
+      "fromNode": "WangEtAl2024",
+      "fromSide": "bottom",
+      "toNode": "YaoEtAl2022",
+      "toSide": "top",
+      "label": "cites (same theme)"
+    },
+    {
+      "id": "edge-YaoEtAl2023-WeiEtAl2022",
+      "fromNode": "YaoEtAl2023",
+      "fromSide": "bottom",
+      "toNode": "WeiEtAl2022",
+      "toSide": "top",
+      "label": "cites (same theme)"
+    },
+    {
+      "id": "edge-YaoEtAl2023-YaoEtAl2022",
+      "fromNode": "YaoEtAl2023",
+      "fromSide": "bottom",
+      "toNode": "YaoEtAl2022",
+      "toSide": "top",
+      "label": "cites (same theme)"
+    },
+    {
+      "id": "edge-DingEtAl2024-WeiEtAl2022",
+      "fromNode": "DingEtAl2024",
+      "fromSide": "bottom",
+      "toNode": "WeiEtAl2022",
+      "toSide": "top",
+      "label": "cites (same theme)"
+    },
+    {
+      "id": "edge-DingEtAl2024-YaoEtAl2022",
+      "fromNode": "DingEtAl2024",
+      "fromSide": "bottom",
+      "toNode": "YaoEtAl2022",
+      "toSide": "top",
+      "label": "cites (same theme)"
+    },
+    {
+      "id": "edge-JiEtAl2025-YaoEtAl2022",
+      "fromNode": "JiEtAl2025",
+      "fromSide": "right",
+      "toNode": "YaoEtAl2022",
+      "toSide": "left",
+      "label": "cross-theme cite"
+    },
+    {
+      "id": "edge-JiEtAl2025-ShinnEtAl2023",
+      "fromNode": "JiEtAl2025",
+      "fromSide": "right",
+      "toNode": "ShinnEtAl2023",
+      "toSide": "left",
+      "label": "cross-theme cite"
+    },
+    {
+      "id": "edge-MartinekEtAl2026-YaoEtAl2022",
+      "fromNode": "MartinekEtAl2026",
+      "fromSide": "right",
+      "toNode": "YaoEtAl2022",
+      "toSide": "left",
+      "label": "cross-theme cite"
+    },
+    {
+      "id": "edge-MartinekEtAl2026-ShinnEtAl2023",
+      "fromNode": "MartinekEtAl2026",
+      "fromSide": "right",
+      "toNode": "ShinnEtAl2023",
+      "toSide": "left",
+      "label": "cross-theme cite"
+    },
+    {
+      "id": "edge-ToledoEtAl2025-YaoEtAl2022",
+      "fromNode": "ToledoEtAl2025",
+      "fromSide": "right",
+      "toNode": "YaoEtAl2022",
+      "toSide": "left",
+      "label": "cross-theme cite"
+    },
+    {
+      "id": "edge-ToledoEtAl2025-ShinnEtAl2023",
+      "fromNode": "ToledoEtAl2025",
+      "fromSide": "right",
+      "toNode": "ShinnEtAl2023",
+      "toSide": "left",
+      "label": "cross-theme cite"
+    },
+    {
+      "id": "edge-GongEtAl2020-BigdelyShamloEtAl2015",
+      "fromNode": "GongEtAl2020",
+      "fromSide": "right",
+      "toNode": "BigdelyShamloEtAl2015",
+      "toSide": "left",
+      "label": "cross-theme cite"
+    },
+    {
+      "id": "edge-GongEtAl2020-MognonEtAl2011",
+      "fromNode": "GongEtAl2020",
+      "fromSide": "right",
+      "toNode": "MognonEtAl2011",
+      "toSide": "left",
+      "label": "cross-theme cite"
+    },
+    {
+      "id": "edge-ChenEtAl2023-SongEtAl2022",
+      "fromNode": "ChenEtAl2023",
+      "fromSide": "bottom",
+      "toNode": "SongEtAl2022",
+      "toSide": "top",
+      "label": "cites (same theme)"
+    },
+    {
+      "id": "edge-ChenEtAl2023-DingEtAl2022",
+      "fromNode": "ChenEtAl2023",
+      "fromSide": "bottom",
+      "toNode": "DingEtAl2022",
+      "toSide": "top",
+      "label": "cites (same theme)"
+    },
+    {
+      "id": "edge-KotheMakeig2013-MognonEtAl2011",
+      "fromNode": "KotheMakeig2013",
+      "fromSide": "bottom",
+      "toNode": "MognonEtAl2011",
+      "toSide": "top",
+      "label": "cites (same theme)"
+    },
+    {
+      "id": "edge-KotheMakeig2013-NolanEtAl2010",
+      "fromNode": "KotheMakeig2013",
+      "fromSide": "bottom",
+      "toNode": "NolanEtAl2010",
+      "toSide": "top",
+      "label": "cites (same theme)"
+    },
+    {
+      "id": "edge-JasEtAl2018-BigdelyShamloEtAl2015",
+      "fromNode": "JasEtAl2018",
+      "fromSide": "bottom",
+      "toNode": "BigdelyShamloEtAl2015",
+      "toSide": "top",
+      "label": "cites (same theme)"
+    },
+    {
+      "id": "edge-JasEtAl2018-MognonEtAl2011",
+      "fromNode": "JasEtAl2018",
+      "fromSide": "bottom",
+      "toNode": "MognonEtAl2011",
+      "toSide": "top",
+      "label": "cites (same theme)"
+    },
+    {
+      "id": "edge-BaratchiEtAl2024-BischlEtAl2023",
+      "fromNode": "BaratchiEtAl2024",
+      "fromSide": "bottom",
+      "toNode": "BischlEtAl2023",
+      "toSide": "top",
+      "label": "cites (same theme)"
+    },
+    {
+      "id": "edge-BaratchiEtAl2024-VincentJidesh2023",
+      "fromNode": "BaratchiEtAl2024",
+      "fromSide": "bottom",
+      "toNode": "VincentJidesh2023",
+      "toSide": "top",
+      "label": "cites (same theme)"
+    },
+    {
+      "id": "edge-SarkarEtAl2025-BigdelyShamloEtAl2015",
+      "fromNode": "SarkarEtAl2025",
+      "fromSide": "right",
+      "toNode": "BigdelyShamloEtAl2015",
+      "toSide": "left",
+      "label": "cross-theme cite"
+    },
+    {
+      "id": "edge-SarkarEtAl2025-MognonEtAl2011",
+      "fromNode": "SarkarEtAl2025",
+      "fromSide": "right",
+      "toNode": "MognonEtAl2011",
+      "toSide": "left",
+      "label": "cross-theme cite"
+    },
+    {
+      "id": "edge-AquiluLlorensSoriaFrisch2025-BigdelyShamloEtAl2015",
+      "fromNode": "AquiluLlorensSoriaFrisch2025",
+      "fromSide": "right",
+      "toNode": "BigdelyShamloEtAl2015",
+      "toSide": "left",
+      "label": "cross-theme cite"
+    },
+    {
+      "id": "edge-AquiluLlorensSoriaFrisch2025-MognonEtAl2011",
+      "fromNode": "AquiluLlorensSoriaFrisch2025",
+      "fromSide": "right",
+      "toNode": "MognonEtAl2011",
+      "toSide": "left",
+      "label": "cross-theme cite"
+    },
+    {
+      "id": "edge-TungEtAl2024-BigdelyShamloEtAl2015",
+      "fromNode": "TungEtAl2024",
+      "fromSide": "right",
+      "toNode": "BigdelyShamloEtAl2015",
+      "toSide": "left",
+      "label": "cross-theme cite"
+    },
+    {
+      "id": "edge-TungEtAl2024-MognonEtAl2011",
+      "fromNode": "TungEtAl2024",
+      "fromSide": "right",
+      "toNode": "MognonEtAl2011",
+      "toSide": "left",
+      "label": "cross-theme cite"
+    },
+    {
+      "id": "edge-NisoEtAl2022-BigdelyShamloEtAl2015",
+      "fromNode": "NisoEtAl2022",
+      "fromSide": "bottom",
+      "toNode": "BigdelyShamloEtAl2015",
+      "toSide": "top",
+      "label": "cites (same theme)"
+    },
+    {
+      "id": "edge-NisoEtAl2022-MognonEtAl2011",
+      "fromNode": "NisoEtAl2022",
+      "fromSide": "bottom",
+      "toNode": "MognonEtAl2011",
+      "toSide": "top",
+      "label": "cites (same theme)"
+    },
+    {
+      "id": "edge-QuocEtAl2024-WeiEtAl2022",
+      "fromNode": "QuocEtAl2024",
+      "fromSide": "bottom",
+      "toNode": "WeiEtAl2022",
+      "toSide": "top",
+      "label": "cites (same theme)"
+    },
+    {
+      "id": "edge-QuocEtAl2024-YaoEtAl2022",
+      "fromNode": "QuocEtAl2024",
+      "fromSide": "bottom",
+      "toNode": "YaoEtAl2022",
+      "toSide": "top",
+      "label": "cites (same theme)"
+    },
+    {
+      "id": "edge-TieEtAl2025-WeiEtAl2022",
+      "fromNode": "TieEtAl2025",
+      "fromSide": "bottom",
+      "toNode": "WeiEtAl2022",
+      "toSide": "top",
+      "label": "cites (same theme)"
+    },
+    {
+      "id": "edge-TieEtAl2025-YaoEtAl2022",
+      "fromNode": "TieEtAl2025",
+      "fromSide": "bottom",
+      "toNode": "YaoEtAl2022",
+      "toSide": "top",
+      "label": "cites (same theme)"
+    },
+    {
+      "id": "edge-LiuEtAl2025a-YaoEtAl2022",
+      "fromNode": "LiuEtAl2025a",
+      "fromSide": "right",
+      "toNode": "YaoEtAl2022",
+      "toSide": "left",
+      "label": "cross-theme cite"
+    },
+    {
+      "id": "edge-LiuEtAl2025a-ShinnEtAl2023",
+      "fromNode": "LiuEtAl2025a",
+      "fromSide": "right",
+      "toNode": "ShinnEtAl2023",
+      "toSide": "left",
+      "label": "cross-theme cite"
+    },
+    {
+      "id": "edge-YouEtAl2025-YaoEtAl2022",
+      "fromNode": "YouEtAl2025",
+      "fromSide": "right",
+      "toNode": "YaoEtAl2022",
+      "toSide": "left",
+      "label": "cross-theme cite"
+    },
+    {
+      "id": "edge-YouEtAl2025-ShinnEtAl2023",
+      "fromNode": "YouEtAl2025",
+      "fromSide": "right",
+      "toNode": "ShinnEtAl2023",
+      "toSide": "left",
+      "label": "cross-theme cite"
+    },
+    {
+      "id": "edge-VincentJidesh2023-FeurerEtAl2020",
+      "fromNode": "VincentJidesh2023",
+      "fromSide": "bottom",
+      "toNode": "FeurerEtAl2020",
+      "toSide": "top",
+      "label": "cites (same theme)"
+    },
+    {
+      "id": "edge-YuEtAl2021-BigdelyShamloEtAl2015",
+      "fromNode": "YuEtAl2021",
+      "fromSide": "right",
+      "toNode": "BigdelyShamloEtAl2015",
+      "toSide": "left",
+      "label": "cross-theme cite"
+    },
+    {
+      "id": "edge-YuEtAl2021-MognonEtAl2011",
+      "fromNode": "YuEtAl2021",
+      "fromSide": "right",
+      "toNode": "MognonEtAl2011",
+      "toSide": "left",
+      "label": "cross-theme cite"
+    },
+    {
+      "id": "edge-TaghiBeyglouBagheri2023-BigdelyShamloEtAl2015",
+      "fromNode": "TaghiBeyglouBagheri2023",
+      "fromSide": "right",
+      "toNode": "BigdelyShamloEtAl2015",
+      "toSide": "left",
+      "label": "cross-theme cite"
+    },
+    {
+      "id": "edge-TaghiBeyglouBagheri2023-MognonEtAl2011",
+      "fromNode": "TaghiBeyglouBagheri2023",
+      "fromSide": "right",
+      "toNode": "MognonEtAl2011",
+      "toSide": "left",
+      "label": "cross-theme cite"
+    }
+  ]
+}
