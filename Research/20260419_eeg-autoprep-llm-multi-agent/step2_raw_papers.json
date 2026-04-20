@@ -1,0 +1,4091 @@
+{
+  "session_id": "20260419",
+  "topic": "EEG-AutoPrep: A Multi-Agent LLM Framework for Automated EEG Preprocessing Pipeline Design via Conditional CASH Optimization",
+  "search_timestamp": "2026-04-19T00:00:00+08:00",
+  "search_summary": {
+    "total_raw_results": 210,
+    "after_dedup": 93,
+    "snowball_additions": 8,
+    "final_count": 93,
+    "sources": {
+      "openalex": 29,
+      "arxiv": 54,
+      "semantic_scholar": 10
+    },
+    "queries": {
+      "Q2": 19,
+      "Q5": 21,
+      "Q4": 26,
+      "Q3": 13,
+      "Q1": 6,
+      "snowball": 8
+    },
+    "doi_coverage": "37/93 (40%)",
+    "hub_papers": [
+      "paper_064",
+      "paper_004",
+      "paper_049",
+      "paper_047",
+      "paper_070",
+      "paper_072",
+      "paper_073",
+      "paper_046",
+      "paper_090",
+      "paper_053"
+    ],
+    "hub_papers_detail": [
+      {
+        "id": "paper_064",
+        "title": "ReAct: Synergizing Reasoning and Acting in Language Models",
+        "in_degree": 27,
+        "citation_count": 7022
+      },
+      {
+        "id": "paper_004",
+        "title": "Auto-Sklearn 2.0: Hands-free AutoML via Meta-Learning",
+        "in_degree": 26,
+        "citation_count": null
+      },
+      {
+        "id": "paper_049",
+        "title": "FASTER: Fully Automated Statistical Thresholding for EEG Artifact Rejection",
+        "in_degree": 24,
+        "citation_count": 1022
+      },
+      {
+        "id": "paper_047",
+        "title": "ADJUST: An Automatic EEG Artifact Detector based on the joint use of spatial and temporal features",
+        "in_degree": 23,
+        "citation_count": 1246
+      },
+      {
+        "id": "paper_070",
+        "title": "Reflexion: Language Agents with Verbal Reinforcement Learning",
+        "in_degree": 20,
+        "citation_count": 259
+      },
+      {
+        "id": "paper_072",
+        "title": "AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation",
+        "in_degree": 20,
+        "citation_count": 147
+      },
+      {
+        "id": "paper_073",
+        "title": "Self-Refine: Iterative Refinement with Self-Feedback",
+        "in_degree": 20,
+        "citation_count": null
+      },
+      {
+        "id": "paper_046",
+        "title": "The PREP pipeline: standardized preprocessing for large-scale EEG analysis",
+        "in_degree": 19,
+        "citation_count": 1366
+      },
+      {
+        "id": "paper_090",
+        "title": "MLAgentBench: Evaluating Language Agents on Machine Learning Experimentation",
+        "in_degree": 16,
+        "citation_count": null
+      },
+      {
+        "id": "paper_053",
+        "title": "Evaluation of Artifact Subspace Reconstruction for Automatic EEG Artifact Removal",
+        "in_degree": 15,
+        "citation_count": 339
+      }
+    ],
+    "clusters": [
+      {
+        "name": "automl_cash",
+        "paper_ids": [
+          "paper_001",
+          "paper_002",
+          "paper_003",
+          "paper_004",
+          "paper_005",
+          "paper_006",
+          "paper_007",
+          "paper_008",
+          "paper_009",
+          "paper_010"
+        ],
+        "theme": "Classical AutoML + CASH / HPO — Auto-sklearn 2.0, Bayesian optimization, multi-fidelity, evolutionary HPO",
+        "count": 10
+      },
+      {
+        "name": "eeg_artifact_dl",
+        "paper_ids": [
+          "paper_011",
+          "paper_012",
+          "paper_013",
+          "paper_014",
+          "paper_015",
+          "paper_016",
+          "paper_017",
+          "paper_018"
+        ],
+        "theme": "Deep-learning artifact removal — autoencoders, transformers, GANs for EOG/EMG/BCG suppression",
+        "count": 8
+      },
+      {
+        "name": "eeg_dl_decoding",
+        "paper_ids": [
+          "paper_019",
+          "paper_020",
+          "paper_021",
+          "paper_022",
+          "paper_023",
+          "paper_024",
+          "paper_025",
+          "paper_026",
+          "paper_027",
+          "paper_028",
+          "paper_029",
+          "paper_030",
+          "paper_031",
+          "paper_032",
+          "paper_033",
+          "paper_034",
+          "paper_035"
+        ],
+        "theme": "Deep-learning BCI decoders — CNN / Transformer / Mamba architectures for motor imagery, emotion, P300, SSVEP",
+        "count": 17
+      },
+      {
+        "name": "eeg_foundation_model",
+        "paper_ids": [
+          "paper_036",
+          "paper_037",
+          "paper_038",
+          "paper_039",
+          "paper_040",
+          "paper_041",
+          "paper_042",
+          "paper_043",
+          "paper_044",
+          "paper_045"
+        ],
+        "theme": "Self-supervised large-scale EEG foundation models (EEGFormer, REVE, BrainOmni, LEAF, EEG-X)",
+        "count": 10
+      },
+      {
+        "name": "eeg_preprocessing_expert",
+        "paper_ids": [
+          "paper_046",
+          "paper_047",
+          "paper_048",
+          "paper_049",
+          "paper_050",
+          "paper_051",
+          "paper_052",
+          "paper_053",
+          "paper_054",
+          "paper_055",
+          "paper_056",
+          "paper_057",
+          "paper_058",
+          "paper_059",
+          "paper_060",
+          "paper_061",
+          "paper_062"
+        ],
+        "theme": "Expert-designed EEG preprocessing pipelines (PREP, HAPPE, Autoreject, ASR, SOUND) and filter/ICA methodology",
+        "count": 17
+      },
+      {
+        "name": "llm_agent_mechanism",
+        "paper_ids": [
+          "paper_063",
+          "paper_064",
+          "paper_065",
+          "paper_066",
+          "paper_067",
+          "paper_068",
+          "paper_069",
+          "paper_070",
+          "paper_071",
+          "paper_072",
+          "paper_073",
+          "paper_074",
+          "paper_075",
+          "paper_076"
+        ],
+        "theme": "Foundational LLM-agent mechanisms — CoT, ReAct, Reflexion, Self-Refine, Tree-of-Thoughts, AutoGen",
+        "count": 14
+      },
+      {
+        "name": "llm_agentic_automl",
+        "paper_ids": [
+          "paper_077",
+          "paper_078",
+          "paper_079",
+          "paper_080",
+          "paper_081",
+          "paper_082",
+          "paper_083",
+          "paper_084",
+          "paper_085",
+          "paper_086",
+          "paper_087",
+          "paper_088",
+          "paper_089",
+          "paper_090",
+          "paper_091",
+          "paper_092",
+          "paper_093"
+        ],
+        "theme": "Agentic AutoML / ML-engineering frameworks — SELA, AutoML-Agent, MLZero, AIDE, MLE-bench",
+        "count": 17
+      }
+    ]
+  },
+  "papers": [
+    {
+      "title": "Hyperparameter optimization: Foundations, algorithms, best practices, and open challenges",
+      "authors": [
+        "Bernd Bischl",
+        "Martin Binder",
+        "Michel Lang",
+        "Tobias Pielok",
+        "Jakob Richter",
+        "Stefan Coors",
+        "Janek Thomas",
+        "Theresa Ullmann",
+        "Marc Becker",
+        "Anne-Laure Boulesteix",
+        "Difan Deng",
+        "Marius Lindauer"
+      ],
+      "year": 2023,
+      "journal": "WIREs Data Mining and Knowledge Discovery",
+      "doi": "10.1002/widm.1484",
+      "url": "https://doi.org/10.1002/widm.1484",
+      "abstract": null,
+      "citation_count": 747,
+      "sources_found_in": [
+        "openalex"
+      ],
+      "openalex_id": "W3179950556",
+      "found_via": "Q2",
+      "cluster": "automl_cash",
+      "id": "paper_001",
+      "is_seed_paper": false,
+      "references": [
+        "paper_004"
+      ],
+      "cited_by": [
+        "paper_003"
+      ],
+      "citation_network": {
+        "in_degree": 1,
+        "out_degree": 1,
+        "is_hub": false,
+        "cluster": "automl_cash"
+      }
+    },
+    {
+      "title": "An improved hyperparameter optimization framework for AutoML systems using evolutionary algorithms",
+      "authors": [
+        "Amala Mary Vincent",
+        "P. Jidesh"
+      ],
+      "year": 2023,
+      "journal": "Scientific Reports",
+      "doi": "10.1038/s41598-023-32027-3",
+      "url": "https://doi.org/10.1038/s41598-023-32027-3",
+      "abstract": null,
+      "citation_count": 127,
+      "sources_found_in": [
+        "openalex"
+      ],
+      "openalex_id": "W4360619614",
+      "found_via": "Q2",
+      "cluster": "automl_cash",
+      "id": "paper_002",
+      "is_seed_paper": false,
+      "references": [
+        "paper_004"
+      ],
+      "cited_by": [
+        "paper_003"
+      ],
+      "citation_network": {
+        "in_degree": 1,
+        "out_degree": 1,
+        "is_hub": false,
+        "cluster": "automl_cash"
+      }
+    },
+    {
+      "title": "Automated machine learning: past, present and future",
+      "authors": [
+        "Mitra Baratchi",
+        "Can Wang",
+        "Steffen Limmer",
+        "Jan N. van Rijn",
+        "Holger H. Hoos",
+        "Thomas Bäck",
+        "Markus Olhofer"
+      ],
+      "year": 2024,
+      "journal": "Artificial Intelligence Review",
+      "doi": "10.1007/s10462-024-10726-1",
+      "url": "https://doi.org/10.1007/s10462-024-10726-1",
+      "abstract": null,
+      "citation_count": 116,
+      "sources_found_in": [
+        "openalex"
+      ],
+      "openalex_id": "W4394927283",
+      "found_via": "Q2",
+      "cluster": "automl_cash",
+      "id": "paper_003",
+      "is_seed_paper": false,
+      "references": [
+        "paper_001",
+        "paper_002",
+        "paper_004"
+      ],
+      "cited_by": [],
+      "citation_network": {
+        "in_degree": 0,
+        "out_degree": 3,
+        "is_hub": false,
+        "cluster": "automl_cash"
+      }
+    },
+    {
+      "title": "Auto-Sklearn 2.0: Hands-free AutoML via Meta-Learning",
+      "authors": [
+        "Matthias Feurer",
+        "Katharina Eggensperger",
+        "Stefan Falkner",
+        "Marius Lindauer",
+        "Frank Hutter"
+      ],
+      "year": 2020,
+      "journal": "JMLR / arXiv (cs.LG)",
+      "doi": null,
+      "url": "https://arxiv.org/abs/2007.04074",
+      "abstract": "Introduces meta-learning techniques and bandit-based budget allocation strategies for improved AutoML performance, achieving substantially better results in 10 minutes than prior version required in an hour.",
+      "citation_count": null,
+      "sources_found_in": [
+        "arxiv"
+      ],
+      "arxiv_id": "2007.04074",
+      "found_via": "Q2",
+      "cluster": "automl_cash",
+      "id": "paper_004",
+      "is_seed_paper": false,
+      "references": [],
+      "cited_by": [
+        "paper_001",
+        "paper_002",
+        "paper_003",
+        "paper_005",
+        "paper_006",
+        "paper_007",
+        "paper_008",
+        "paper_009",
+        "paper_010",
+        "paper_077",
+        "paper_078",
+        "paper_079",
+        "paper_080",
+        "paper_081",
+        "paper_082",
+        "paper_083",
+        "paper_084",
+        "paper_085",
+        "paper_086",
+        "paper_087",
+        "paper_088",
+        "paper_089",
+        "paper_090",
+        "paper_091",
+        "paper_092",
+        "paper_093"
+      ],
+      "citation_network": {
+        "in_degree": 26,
+        "out_degree": 0,
+        "is_hub": true,
+        "cluster": "automl_cash"
+      }
+    },
+    {
+      "title": "Efficient Automated Deep Learning for Time Series Forecasting",
+      "authors": [
+        "Difan Deng",
+        "Florian Karl",
+        "Frank Hutter",
+        "Bernd Bischl",
+        "Marius Lindauer"
+      ],
+      "year": 2022,
+      "journal": "arXiv (cs.LG)",
+      "doi": null,
+      "url": "https://arxiv.org/abs/2205.05511",
+      "abstract": "Efficient AutoML approach using Bayesian optimization with multi-fidelity techniques to jointly optimize neural architecture and hyperparameters for forecasting tasks.",
+      "citation_count": null,
+      "sources_found_in": [
+        "arxiv"
+      ],
+      "arxiv_id": "2205.05511",
+      "found_via": "Q2",
+      "cluster": "automl_cash",
+      "id": "paper_005",
+      "is_seed_paper": false,
+      "references": [
+        "paper_004"
+      ],
+      "cited_by": [],
+      "citation_network": {
+        "in_degree": 0,
+        "out_degree": 1,
+        "is_hub": false,
+        "cluster": "automl_cash"
+      }
+    },
+    {
+      "title": "Review of Automated Time Series Forecasting Pipelines",
+      "authors": [
+        "Stefan Meisenbacher",
+        "Marian Turowski",
+        "Kaleb Phipps",
+        "Martin Rätz",
+        "Dirk Müller",
+        "Veit Hagenmeyer",
+        "Ralf Mikut"
+      ],
+      "year": 2022,
+      "journal": "arXiv (cs.LG)",
+      "doi": null,
+      "url": "https://arxiv.org/abs/2202.01712",
+      "abstract": "Comprehensive analysis revealing that majority of papers only cover two or three of five critical pipeline sections (preprocessing, feature engineering, HPO, method selection, ensembling).",
+      "citation_count": null,
+      "sources_found_in": [
+        "arxiv"
+      ],
+      "arxiv_id": "2202.01712",
+      "found_via": "Q2",
+      "cluster": "automl_cash",
+      "id": "paper_006",
+      "is_seed_paper": false,
+      "references": [
+        "paper_004"
+      ],
+      "cited_by": [],
+      "citation_network": {
+        "in_degree": 0,
+        "out_degree": 1,
+        "is_hub": false,
+        "cluster": "automl_cash"
+      }
+    },
+    {
+      "title": "AutoML Meets Time Series Regression: Design and Analysis of the AutoSeries Challenge",
+      "authors": [
+        "Zhen Xu",
+        "Wei-Wei Tu",
+        "Isabelle Guyon"
+      ],
+      "year": 2021,
+      "journal": "arXiv (cs.LG)",
+      "doi": null,
+      "url": "https://arxiv.org/abs/2107.13186",
+      "abstract": "Documents the first AutoSeries challenge using 10 datasets across diverse domains.",
+      "citation_count": null,
+      "sources_found_in": [
+        "arxiv"
+      ],
+      "arxiv_id": "2107.13186",
+      "found_via": "Q5",
+      "cluster": "automl_cash",
+      "id": "paper_007",
+      "is_seed_paper": false,
+      "references": [
+        "paper_004"
+      ],
+      "cited_by": [],
+      "citation_network": {
+        "in_degree": 0,
+        "out_degree": 1,
+        "is_hub": false,
+        "cluster": "automl_cash"
+      }
+    },
+    {
+      "title": "AutoGluon-TimeSeries: AutoML for Probabilistic Time Series Forecasting",
+      "authors": [
+        "Oleksandr Shchur",
+        "Caner Turkmen",
+        "Nick Erickson",
+        "Huibin Shen",
+        "Alexander Shirkov",
+        "Tony Hu",
+        "Yuyang Wang"
+      ],
+      "year": 2023,
+      "journal": "arXiv (cs.LG)",
+      "doi": null,
+      "url": "https://arxiv.org/abs/2308.05566",
+      "abstract": "Open-source AutoML library enabling users to generate forecasts with just 3 lines of Python code.",
+      "citation_count": null,
+      "sources_found_in": [
+        "arxiv"
+      ],
+      "arxiv_id": "2308.05566",
+      "found_via": "Q5",
+      "cluster": "automl_cash",
+      "id": "paper_008",
+      "is_seed_paper": false,
+      "references": [
+        "paper_004"
+      ],
+      "cited_by": [],
+      "citation_network": {
+        "in_degree": 0,
+        "out_degree": 1,
+        "is_hub": false,
+        "cluster": "automl_cash"
+      }
+    },
+    {
+      "title": "auto-sktime: Automated Time Series Forecasting",
+      "authors": [
+        "Marc-André Zöller",
+        "Marius Lindauer",
+        "Marco F. Huber"
+      ],
+      "year": 2023,
+      "journal": "arXiv (cs.LG)",
+      "doi": null,
+      "url": "https://arxiv.org/abs/2312.08528",
+      "abstract": "Framework employing Bayesian optimization to construct forecasting pipelines from statistical, ML, and DNN models, using warm-starting and multi-fidelity optimization.",
+      "citation_count": null,
+      "sources_found_in": [
+        "arxiv"
+      ],
+      "arxiv_id": "2312.08528",
+      "found_via": "Q5",
+      "cluster": "automl_cash",
+      "id": "paper_009",
+      "is_seed_paper": false,
+      "references": [
+        "paper_004"
+      ],
+      "cited_by": [],
+      "citation_network": {
+        "in_degree": 0,
+        "out_degree": 1,
+        "is_hub": false,
+        "cluster": "automl_cash"
+      }
+    },
+    {
+      "title": "Clairvoyance: A Pipeline Toolkit for Medical Time Series",
+      "authors": [
+        "Daniel Jarrett",
+        "Jinsung Yoon",
+        "Ioana Bica",
+        "Zhaozhi Qian",
+        "Ari Ercole",
+        "Mihaela van der Schaar"
+      ],
+      "year": 2021,
+      "journal": "arXiv (cs.LG)",
+      "doi": null,
+      "url": "https://arxiv.org/abs/2310.18688",
+      "abstract": "AutoML-friendly pipeline toolkit for clinical time series addressing preprocessing, imputation, feature selection, and prediction.",
+      "citation_count": null,
+      "sources_found_in": [
+        "arxiv"
+      ],
+      "arxiv_id": "2310.18688",
+      "found_via": "Q5",
+      "cluster": "automl_cash",
+      "id": "paper_010",
+      "is_seed_paper": false,
+      "references": [
+        "paper_004"
+      ],
+      "cited_by": [
+        "paper_012",
+        "paper_014",
+        "paper_015",
+        "paper_016",
+        "paper_017"
+      ],
+      "citation_network": {
+        "in_degree": 5,
+        "out_degree": 1,
+        "is_hub": true,
+        "cluster": "automl_cash"
+      }
+    },
+    {
+      "title": "Embedding Decomposition for Artifacts Removal in EEG Signals (DeepSeparator)",
+      "authors": [
+        "Junjie Yu",
+        "Chenyi Li",
+        "Kexin Lou",
+        "Chen Wei",
+        "Quanying Liu"
+      ],
+      "year": 2021,
+      "journal": "arXiv (cs.LG)",
+      "doi": null,
+      "url": "https://arxiv.org/abs/2112.00989",
+      "abstract": "DeepSeparator separates neural signal and artifacts in the embedding space through encoder-decoder architecture with decomposition modules, addressing EOG and EMG contamination.",
+      "citation_count": null,
+      "sources_found_in": [
+        "arxiv"
+      ],
+      "arxiv_id": "2112.00989",
+      "found_via": "Q2",
+      "cluster": "eeg_artifact_dl",
+      "id": "paper_011",
+      "is_seed_paper": false,
+      "references": [
+        "paper_013",
+        "paper_046",
+        "paper_047",
+        "paper_049",
+        "paper_050",
+        "paper_053"
+      ],
+      "cited_by": [],
+      "citation_network": {
+        "in_degree": 0,
+        "out_degree": 6,
+        "is_hub": false,
+        "cluster": "eeg_artifact_dl"
+      }
+    },
+    {
+      "title": "ART: Artifact Removal Transformer for Reconstructing Noise-Free Multichannel EEG Signals",
+      "authors": [
+        "Chun-Hsiang Chuang",
+        "Kong-Yi Chang",
+        "Chih-Sheng Huang",
+        "Anne-Mei Bessas"
+      ],
+      "year": 2024,
+      "journal": "arXiv (eess.SP)",
+      "doi": null,
+      "url": "https://arxiv.org/abs/2409.07326",
+      "abstract": "Transformer-based architecture capturing millisecond-scale dynamics characteristic of EEG signals, validated across diverse BCI datasets.",
+      "citation_count": null,
+      "sources_found_in": [
+        "arxiv"
+      ],
+      "arxiv_id": "2409.07326",
+      "found_via": "Q2",
+      "cluster": "eeg_artifact_dl",
+      "id": "paper_012",
+      "is_seed_paper": false,
+      "references": [
+        "paper_010",
+        "paper_013",
+        "paper_017",
+        "paper_022",
+        "paper_024",
+        "paper_026",
+        "paper_046",
+        "paper_047",
+        "paper_048",
+        "paper_049",
+        "paper_050",
+        "paper_053",
+        "paper_072"
+      ],
+      "cited_by": [],
+      "citation_network": {
+        "in_degree": 0,
+        "out_degree": 13,
+        "is_hub": false,
+        "cluster": "eeg_artifact_dl"
+      }
+    },
+    {
+      "title": "Deep Learning in EEG: Advance of the Last Ten-Year Critical Period",
+      "authors": [
+        "Shu Gong",
+        "Kaibo Xing",
+        "Andrzej Cichocki",
+        "Junhua Li"
+      ],
+      "year": 2020,
+      "journal": "IEEE Transactions on Cognitive and Developmental Systems",
+      "doi": "10.1109/tcds.2021.3079712",
+      "url": "https://doi.org/10.1109/TCDS.2021.3079712",
+      "abstract": "Comprehensive survey addressing artifact removal and deep learning model applications in EEG across BCI, disease detection, and emotion recognition domains.",
+      "citation_count": null,
+      "sources_found_in": [
+        "arxiv"
+      ],
+      "arxiv_id": "2011.11128",
+      "found_via": "Q4",
+      "cluster": "eeg_artifact_dl",
+      "id": "paper_013",
+      "is_seed_paper": false,
+      "references": [
+        "paper_046",
+        "paper_047",
+        "paper_049",
+        "paper_050",
+        "paper_053"
+      ],
+      "cited_by": [
+        "paper_011",
+        "paper_012",
+        "paper_014",
+        "paper_015",
+        "paper_016",
+        "paper_017"
+      ],
+      "citation_network": {
+        "in_degree": 6,
+        "out_degree": 5,
+        "is_hub": true,
+        "cluster": "eeg_artifact_dl"
+      }
+    },
+    {
+      "title": "EEGReXferNet: A Lightweight Gen-AI Framework for EEG Subspace Reconstruction via Cross-Subject Transfer Learning",
+      "authors": [
+        "Shantanu Sarkar",
+        "Piotr Nabrzyski",
+        "Saurabh Prasad",
+        "Jose Luis Contreras-Vidal"
+      ],
+      "year": 2025,
+      "journal": "arXiv (eess.SP)",
+      "doi": null,
+      "url": "https://arxiv.org/abs/2511.02848",
+      "abstract": "Lightweight generative framework using band-specific convolution for artifact removal, achieving mean PSD correlation >= 0.95 while reducing computational overhead.",
+      "citation_count": null,
+      "sources_found_in": [
+        "arxiv"
+      ],
+      "arxiv_id": "2511.02848",
+      "found_via": "Q2",
+      "cluster": "eeg_artifact_dl",
+      "id": "paper_014",
+      "is_seed_paper": false,
+      "references": [
+        "paper_010",
+        "paper_013",
+        "paper_017",
+        "paper_022",
+        "paper_024",
+        "paper_026",
+        "paper_032",
+        "paper_046",
+        "paper_047",
+        "paper_048",
+        "paper_049",
+        "paper_050",
+        "paper_053",
+        "paper_061",
+        "paper_072",
+        "paper_075"
+      ],
+      "cited_by": [],
+      "citation_network": {
+        "in_degree": 0,
+        "out_degree": 16,
+        "is_hub": false,
+        "cluster": "eeg_artifact_dl"
+      }
+    },
+    {
+      "title": "EEG Artifact Detection and Correction with Deep Autoencoders (LSTEEG)",
+      "authors": [
+        "David Aquilué-Llorens",
+        "Aureli Soria-Frisch"
+      ],
+      "year": 2025,
+      "journal": "arXiv (cs.LG)",
+      "doi": null,
+      "url": "https://arxiv.org/abs/2502.08686",
+      "abstract": "LSTEEG, an LSTM-based autoencoder capturing non-linear dependencies in sequential EEG data for automated artifact detection and correction, enhancing interpretability of latent space.",
+      "citation_count": null,
+      "sources_found_in": [
+        "arxiv"
+      ],
+      "arxiv_id": "2502.08686",
+      "found_via": "Q2",
+      "cluster": "eeg_artifact_dl",
+      "id": "paper_015",
+      "is_seed_paper": false,
+      "references": [
+        "paper_010",
+        "paper_013",
+        "paper_017",
+        "paper_022",
+        "paper_024",
+        "paper_026",
+        "paper_032",
+        "paper_046",
+        "paper_047",
+        "paper_048",
+        "paper_049",
+        "paper_050",
+        "paper_053",
+        "paper_061",
+        "paper_072",
+        "paper_075"
+      ],
+      "cited_by": [],
+      "citation_network": {
+        "in_degree": 0,
+        "out_degree": 16,
+        "is_hub": false,
+        "cluster": "eeg_artifact_dl"
+      }
+    },
+    {
+      "title": "A Hybrid Artificial Intelligence System for Automated EEG Background Analysis",
+      "authors": [
+        "Chin-Sung Tung",
+        "Sheng-Fu Liang",
+        "Shu-Feng Chang",
+        "Chung-Ping Young"
+      ],
+      "year": 2024,
+      "journal": "IEEE Journal of Biomedical and Health Informatics",
+      "doi": "10.1109/jbhi.2024.3496996",
+      "url": "https://doi.org/10.1109/JBHI.2024.3496996",
+      "abstract": "Integrates deep learning for posterior dominant rhythm prediction, unsupervised artifact removal, and anomaly detection with large language models for clinical report generation.",
+      "citation_count": null,
+      "sources_found_in": [
+        "arxiv"
+      ],
+      "arxiv_id": "2411.09874",
+      "found_via": "Q3",
+      "cluster": "eeg_artifact_dl",
+      "id": "paper_016",
+      "is_seed_paper": false,
+      "references": [
+        "paper_010",
+        "paper_013",
+        "paper_017",
+        "paper_022",
+        "paper_024",
+        "paper_026",
+        "paper_046",
+        "paper_047",
+        "paper_048",
+        "paper_049",
+        "paper_050",
+        "paper_053",
+        "paper_072"
+      ],
+      "cited_by": [],
+      "citation_network": {
+        "in_degree": 0,
+        "out_degree": 13,
+        "is_hub": false,
+        "cluster": "eeg_artifact_dl"
+      }
+    },
+    {
+      "title": "EOG Artifact Removal from Single and Multi-channel EEG Recordings through LSTM and ICA",
+      "authors": [
+        "Behrad TaghiBeyglou",
+        "Fatemeh Bagheri"
+      ],
+      "year": 2023,
+      "journal": "arXiv (eess.SP)",
+      "doi": null,
+      "url": "https://arxiv.org/abs/2308.13371",
+      "abstract": "Combines LSTM networks with ICA to estimate and remove electrooculogram artifacts from contaminated EEG without simultaneous EOG recordings.",
+      "citation_count": null,
+      "sources_found_in": [
+        "arxiv"
+      ],
+      "arxiv_id": "2308.13371",
+      "found_via": "Q2",
+      "cluster": "eeg_artifact_dl",
+      "id": "paper_017",
+      "is_seed_paper": false,
+      "references": [
+        "paper_010",
+        "paper_013",
+        "paper_022",
+        "paper_024",
+        "paper_026",
+        "paper_046",
+        "paper_047",
+        "paper_048",
+        "paper_049",
+        "paper_050",
+        "paper_053"
+      ],
+      "cited_by": [
+        "paper_012",
+        "paper_014",
+        "paper_015",
+        "paper_016"
+      ],
+      "citation_network": {
+        "in_degree": 4,
+        "out_degree": 11,
+        "is_hub": true,
+        "cluster": "eeg_artifact_dl"
+      }
+    },
+    {
+      "title": "A novel convolutional neural network model to remove muscle artifacts from EEG",
+      "authors": [
+        "Haoming Zhang",
+        "Chen Wei",
+        "Mingqi Zhao",
+        "Haiyan Wu",
+        "Quanying Liu"
+      ],
+      "year": 2020,
+      "journal": "arXiv (eess.SP)",
+      "doi": null,
+      "url": "https://arxiv.org/abs/2010.11709",
+      "abstract": "CNN with gradually ascending feature dimensions and downsampling in time series, significantly outperforming benchmark networks while addressing EMG artifact overfitting issues.",
+      "citation_count": null,
+      "sources_found_in": [
+        "arxiv"
+      ],
+      "arxiv_id": "2010.11709",
+      "found_via": "Q2",
+      "cluster": "eeg_artifact_dl",
+      "id": "paper_018",
+      "is_seed_paper": false,
+      "references": [
+        "paper_046",
+        "paper_047",
+        "paper_049",
+        "paper_050",
+        "paper_053"
+      ],
+      "cited_by": [],
+      "citation_network": {
+        "in_degree": 0,
+        "out_degree": 5,
+        "is_hub": false,
+        "cluster": "eeg_artifact_dl"
+      }
+    },
+    {
+      "title": "EEG Conformer: Convolutional Transformer for EEG Decoding and Visualization",
+      "authors": [
+        "Yonghao Song",
+        "Qingqing Zheng",
+        "Bingchuan Liu",
+        "Xiaorong Gao"
+      ],
+      "year": 2022,
+      "journal": "IEEE Transactions on Neural Systems and Rehabilitation Engineering",
+      "doi": "10.1109/tnsre.2022.3230250",
+      "url": "https://doi.org/10.1109/tnsre.2022.3230250",
+      "abstract": null,
+      "citation_count": 743,
+      "sources_found_in": [
+        "openalex"
+      ],
+      "openalex_id": "W4312597583",
+      "found_via": "Q4",
+      "cluster": "eeg_dl_decoding",
+      "id": "paper_019",
+      "is_seed_paper": false,
+      "references": [],
+      "cited_by": [
+        "paper_023",
+        "paper_027",
+        "paper_028",
+        "paper_029",
+        "paper_030",
+        "paper_031",
+        "paper_032",
+        "paper_033",
+        "paper_034",
+        "paper_035"
+      ],
+      "citation_network": {
+        "in_degree": 10,
+        "out_degree": 0,
+        "is_hub": true,
+        "cluster": "eeg_dl_decoding"
+      }
+    },
+    {
+      "title": "EEG-based Brain-Computer Interfaces (BCIs): A Survey of Recent Studies on Signal Sensing Technologies and Computational Intelligence Approaches",
+      "authors": [
+        "Xiaotong Gu",
+        "Zehong Cao",
+        "Alireza Jolfaei",
+        "Peng Xu",
+        "Dongrui Wu",
+        "Tzyy-Ping Jung",
+        "Chin-Teng Lin"
+      ],
+      "year": 2021,
+      "journal": "IEEE/ACM Transactions on Computational Biology and Bioinformatics",
+      "doi": "10.1109/tcbb.2021.3052811",
+      "url": "https://doi.org/10.1109/tcbb.2021.3052811",
+      "abstract": null,
+      "citation_count": 371,
+      "sources_found_in": [
+        "openalex"
+      ],
+      "openalex_id": "W3121810080",
+      "found_via": "Q4",
+      "cluster": "eeg_dl_decoding",
+      "id": "paper_020",
+      "is_seed_paper": false,
+      "references": [],
+      "cited_by": [],
+      "citation_network": {
+        "in_degree": 0,
+        "out_degree": 0,
+        "is_hub": false,
+        "cluster": "eeg_dl_decoding"
+      }
+    },
+    {
+      "title": "TSception: Capturing Temporal Dynamics and Spatial Asymmetry From EEG for Emotion Recognition",
+      "authors": [
+        "Yi Ding",
+        "Neethu Robinson",
+        "Su Zhang",
+        "Qiuhao Zeng",
+        "Cuntai Guan"
+      ],
+      "year": 2022,
+      "journal": "IEEE Transactions on Affective Computing",
+      "doi": "10.1109/taffc.2022.3169001",
+      "url": "https://doi.org/10.1109/taffc.2022.3169001",
+      "abstract": null,
+      "citation_count": 321,
+      "sources_found_in": [
+        "openalex"
+      ],
+      "openalex_id": "W3140416091",
+      "found_via": "Q4",
+      "cluster": "eeg_dl_decoding",
+      "id": "paper_021",
+      "is_seed_paper": false,
+      "references": [],
+      "cited_by": [
+        "paper_023",
+        "paper_027",
+        "paper_028",
+        "paper_029",
+        "paper_030",
+        "paper_031",
+        "paper_032",
+        "paper_033",
+        "paper_034",
+        "paper_035"
+      ],
+      "citation_network": {
+        "in_degree": 10,
+        "out_degree": 0,
+        "is_hub": true,
+        "cluster": "eeg_dl_decoding"
+      }
+    },
+    {
+      "title": "Past, Present, and Future of EEG-Based BCI Applications",
+      "authors": [
+        "Kaido Värbu",
+        "Naveed Muhammad",
+        "Yar Muhammad"
+      ],
+      "year": 2022,
+      "journal": "Sensors",
+      "doi": "10.3390/s22093331",
+      "url": "https://doi.org/10.3390/s22093331",
+      "abstract": null,
+      "citation_count": 284,
+      "sources_found_in": [
+        "openalex"
+      ],
+      "openalex_id": "W4224943994",
+      "found_via": "Q4",
+      "cluster": "eeg_dl_decoding",
+      "id": "paper_022",
+      "is_seed_paper": false,
+      "references": [],
+      "cited_by": [
+        "paper_012",
+        "paper_014",
+        "paper_015",
+        "paper_016",
+        "paper_017"
+      ],
+      "citation_network": {
+        "in_degree": 5,
+        "out_degree": 0,
+        "is_hub": true,
+        "cluster": "eeg_dl_decoding"
+      }
+    },
+    {
+      "title": "Toward reliable signals decoding for electroencephalogram: A benchmark study to EEGNeX",
+      "authors": [
+        "Xia Chen",
+        "Xiangbin Teng",
+        "Han Chen",
+        "Yafeng Pan",
+        "Philipp Geyer"
+      ],
+      "year": 2023,
+      "journal": "Biomedical Signal Processing and Control",
+      "doi": "10.1016/j.bspc.2023.105475",
+      "url": "https://doi.org/10.1016/j.bspc.2023.105475",
+      "abstract": null,
+      "citation_count": 87,
+      "sources_found_in": [
+        "openalex"
+      ],
+      "openalex_id": "W4386996783",
+      "found_via": "Q4",
+      "cluster": "eeg_dl_decoding",
+      "id": "paper_023",
+      "is_seed_paper": false,
+      "references": [
+        "paper_019",
+        "paper_021"
+      ],
+      "cited_by": [],
+      "citation_network": {
+        "in_degree": 0,
+        "out_degree": 2,
+        "is_hub": false,
+        "cluster": "eeg_dl_decoding"
+      }
+    },
+    {
+      "title": "EEG-Inception: An Accurate and Robust End-to-End Neural Network for EEG-based Motor Imagery Classification",
+      "authors": [
+        "Ce Zhang",
+        "Young-Keun Kim",
+        "Azim Eskandarian"
+      ],
+      "year": 2021,
+      "journal": "arXiv (eess.SP)",
+      "doi": null,
+      "url": "https://arxiv.org/abs/2101.10932",
+      "abstract": "Develops an end-to-end CNN that processes raw EEG signals without complex preprocessing, achieving average accuracy of 88.4% and 88.6% on competition datasets.",
+      "citation_count": null,
+      "sources_found_in": [
+        "arxiv"
+      ],
+      "arxiv_id": "2101.10932",
+      "found_via": "Q4",
+      "cluster": "eeg_dl_decoding",
+      "id": "paper_024",
+      "is_seed_paper": false,
+      "references": [],
+      "cited_by": [
+        "paper_012",
+        "paper_014",
+        "paper_015",
+        "paper_016",
+        "paper_017"
+      ],
+      "citation_network": {
+        "in_degree": 5,
+        "out_degree": 0,
+        "is_hub": true,
+        "cluster": "eeg_dl_decoding"
+      }
+    },
+    {
+      "title": "Transformer-based Spatial-Temporal Feature Learning for EEG Decoding",
+      "authors": [
+        "Yonghao Song",
+        "Xueyu Jia",
+        "Lie Yang",
+        "Longhan Xie"
+      ],
+      "year": 2021,
+      "journal": "arXiv (eess.SP)",
+      "doi": null,
+      "url": "https://arxiv.org/abs/2106.11170",
+      "abstract": "Applies transformer attention mechanisms to enhance spatial feature relevance, reaching state-of-the-art in multi-classification of EEG.",
+      "citation_count": null,
+      "sources_found_in": [
+        "arxiv"
+      ],
+      "arxiv_id": "2106.11170",
+      "found_via": "Q4",
+      "cluster": "eeg_dl_decoding",
+      "id": "paper_025",
+      "is_seed_paper": false,
+      "references": [],
+      "cited_by": [],
+      "citation_network": {
+        "in_degree": 0,
+        "out_degree": 0,
+        "is_hub": false,
+        "cluster": "eeg_dl_decoding"
+      }
+    },
+    {
+      "title": "EEG-ITNet: An Explainable Inception Temporal Convolutional Network for Motor Imagery Classification",
+      "authors": [
+        "Abbas Salami",
+        "Javier Andreu-Perez",
+        "Helge Gillmeister"
+      ],
+      "year": 2022,
+      "journal": "IEEE Access",
+      "doi": "10.1109/access.2022.3161489",
+      "url": "https://doi.org/10.1109/ACCESS.2022.3161489",
+      "abstract": "End-to-end architecture utilizing inception modules and causal dilated convolutions, achieving up to 5.9% improvement with enhanced interpretability over competitors.",
+      "citation_count": null,
+      "sources_found_in": [
+        "arxiv"
+      ],
+      "arxiv_id": "2204.06947",
+      "found_via": "Q4",
+      "cluster": "eeg_dl_decoding",
+      "id": "paper_026",
+      "is_seed_paper": false,
+      "references": [],
+      "cited_by": [
+        "paper_012",
+        "paper_014",
+        "paper_015",
+        "paper_016",
+        "paper_017"
+      ],
+      "citation_network": {
+        "in_degree": 5,
+        "out_degree": 0,
+        "is_hub": true,
+        "cluster": "eeg_dl_decoding"
+      }
+    },
+    {
+      "title": "MIRepNet: A Pipeline and Foundation Model for EEG-Based Motor Imagery Classification",
+      "authors": [
+        "Dingkun Liu",
+        "Zhu Chen",
+        "Jingwei Luo",
+        "Shijie Lian",
+        "Dongrui Wu"
+      ],
+      "year": 2025,
+      "journal": "arXiv (cs.CV)",
+      "doi": null,
+      "url": "https://arxiv.org/abs/2507.20254",
+      "abstract": "Proposes a foundation model with neurophysiologically-informed preprocessing and hybrid pretraining, demonstrating state-of-the-art performance across multiple motor imagery datasets.",
+      "citation_count": null,
+      "sources_found_in": [
+        "arxiv"
+      ],
+      "arxiv_id": "2507.20254",
+      "found_via": "Q4",
+      "cluster": "eeg_dl_decoding",
+      "id": "paper_027",
+      "is_seed_paper": false,
+      "references": [
+        "paper_019",
+        "paper_021"
+      ],
+      "cited_by": [],
+      "citation_network": {
+        "in_degree": 0,
+        "out_degree": 2,
+        "is_hub": false,
+        "cluster": "eeg_dl_decoding"
+      }
+    },
+    {
+      "title": "DBConformer: Dual-Branch Convolutional Transformer for EEG Decoding",
+      "authors": [
+        "Ziwei Wang",
+        "Hongbin Wang",
+        "Tianwang Jia",
+        "Xingyi He",
+        "Siyang Li",
+        "Dongrui Wu"
+      ],
+      "year": 2025,
+      "journal": "arXiv (cs.LG)",
+      "doi": null,
+      "url": "https://arxiv.org/abs/2506.21140",
+      "abstract": "Dual-branch Conformer integrating temporal and spatial streams with channel attention, outperforming 13 baselines across motor imagery, seizure detection, and VEP paradigms.",
+      "citation_count": null,
+      "sources_found_in": [
+        "arxiv"
+      ],
+      "arxiv_id": "2506.21140",
+      "found_via": "Q4",
+      "cluster": "eeg_dl_decoding",
+      "id": "paper_028",
+      "is_seed_paper": false,
+      "references": [
+        "paper_019",
+        "paper_021"
+      ],
+      "cited_by": [],
+      "citation_network": {
+        "in_degree": 0,
+        "out_degree": 2,
+        "is_hub": false,
+        "cluster": "eeg_dl_decoding"
+      }
+    },
+    {
+      "title": "MVCNet: Multi-View Contrastive Network for Motor Imagery Classification",
+      "authors": [
+        "Ziwei Wang",
+        "Siyang Li",
+        "Xiaoqing Chen",
+        "Dongrui Wu"
+      ],
+      "year": 2025,
+      "journal": "arXiv (eess.SP)",
+      "doi": null,
+      "url": "https://arxiv.org/abs/2502.17482",
+      "abstract": "Dual-branch contrastive architecture combining CNN and Transformer with unified augmentation pipeline, demonstrating superior generalization across five public datasets.",
+      "citation_count": null,
+      "sources_found_in": [
+        "arxiv"
+      ],
+      "arxiv_id": "2502.17482",
+      "found_via": "Q4",
+      "cluster": "eeg_dl_decoding",
+      "id": "paper_029",
+      "is_seed_paper": false,
+      "references": [
+        "paper_019",
+        "paper_021"
+      ],
+      "cited_by": [],
+      "citation_network": {
+        "in_degree": 0,
+        "out_degree": 2,
+        "is_hub": false,
+        "cluster": "eeg_dl_decoding"
+      }
+    },
+    {
+      "title": "Cortical-SSM: A Deep State Space Model for EEG and ECoG Motor Imagery Decoding",
+      "authors": [
+        "Shuntaro Suzuki",
+        "Shunya Nagashima",
+        "Masayuki Hirata",
+        "Komei Sugiura"
+      ],
+      "year": 2025,
+      "journal": "arXiv (cs.CV)",
+      "doi": null,
+      "url": "https://arxiv.org/abs/2510.15371",
+      "abstract": "Novel state space model addressing temporal, spatial, and frequency domain dependencies in motor imagery signals, outperforming transformer-based approaches on three benchmarks.",
+      "citation_count": null,
+      "sources_found_in": [
+        "arxiv"
+      ],
+      "arxiv_id": "2510.15371",
+      "found_via": "Q4",
+      "cluster": "eeg_dl_decoding",
+      "id": "paper_030",
+      "is_seed_paper": false,
+      "references": [
+        "paper_019",
+        "paper_021"
+      ],
+      "cited_by": [],
+      "citation_network": {
+        "in_degree": 0,
+        "out_degree": 2,
+        "is_hub": false,
+        "cluster": "eeg_dl_decoding"
+      }
+    },
+    {
+      "title": "Mirror contrastive loss based sliding window transformer for subject-independent motor imagery based EEG signal recognition",
+      "authors": [
+        "Jing Luo",
+        "Qi Mao",
+        "Weiwei Shi",
+        "Zhenghao Shi",
+        "Xiaofan Wang",
+        "Xiaofeng Lu",
+        "Xinhong Hei"
+      ],
+      "year": 2024,
+      "journal": "arXiv (eess.SP)",
+      "doi": null,
+      "url": "https://arxiv.org/abs/2409.00130",
+      "abstract": "Proposes MCL-SWT model utilizing mirror contrastive loss and temporal sliding window transformer architecture for enhanced EEG classification, surpassing state-of-the-art by 2-3%.",
+      "citation_count": null,
+      "sources_found_in": [
+        "arxiv"
+      ],
+      "arxiv_id": "2409.00130",
+      "found_via": "Q4",
+      "cluster": "eeg_dl_decoding",
+      "id": "paper_031",
+      "is_seed_paper": false,
+      "references": [
+        "paper_019",
+        "paper_021"
+      ],
+      "cited_by": [],
+      "citation_network": {
+        "in_degree": 0,
+        "out_degree": 2,
+        "is_hub": false,
+        "cluster": "eeg_dl_decoding"
+      }
+    },
+    {
+      "title": "Spatial-Temporal Mamba Network for EEG-based Motor Imagery Classification",
+      "authors": [
+        "Xiaoxiao Yang",
+        "Ziyu Jia"
+      ],
+      "year": 2024,
+      "journal": "arXiv (cs.HC)",
+      "doi": null,
+      "url": "https://arxiv.org/abs/2409.09627",
+      "abstract": "Leverages Mamba state space architecture for extracting the complex spatial-temporal information inherent in EEG, with superior performance on BCI competition datasets.",
+      "citation_count": null,
+      "sources_found_in": [
+        "arxiv"
+      ],
+      "arxiv_id": "2409.09627",
+      "found_via": "Q4",
+      "cluster": "eeg_dl_decoding",
+      "id": "paper_032",
+      "is_seed_paper": false,
+      "references": [
+        "paper_019",
+        "paper_021"
+      ],
+      "cited_by": [
+        "paper_014",
+        "paper_015"
+      ],
+      "citation_network": {
+        "in_degree": 2,
+        "out_degree": 2,
+        "is_hub": false,
+        "cluster": "eeg_dl_decoding"
+      }
+    },
+    {
+      "title": "EEG-MFTNet: An Enhanced EEGNet Architecture with Multi-Scale Temporal Convolutions and Transformer Fusion for Cross-Session Motor Imagery Decoding",
+      "authors": [
+        "Panagiotis Andrikopoulos",
+        "Siamak Mehrkanoon"
+      ],
+      "year": 2026,
+      "journal": "arXiv (cs.LG)",
+      "doi": null,
+      "url": "https://arxiv.org/abs/2604.05843",
+      "abstract": "Introduces enhanced EEGNet with multi-scale convolutions and Transformer encoder, achieving 58.9% accuracy on cross-session motor imagery while maintaining low computational complexity.",
+      "citation_count": null,
+      "sources_found_in": [
+        "arxiv"
+      ],
+      "arxiv_id": "2604.05843",
+      "found_via": "Q4",
+      "cluster": "eeg_dl_decoding",
+      "id": "paper_033",
+      "is_seed_paper": false,
+      "references": [
+        "paper_019",
+        "paper_021"
+      ],
+      "cited_by": [],
+      "citation_network": {
+        "in_degree": 0,
+        "out_degree": 2,
+        "is_hub": false,
+        "cluster": "eeg_dl_decoding"
+      }
+    },
+    {
+      "title": "Investigating the Impact of Rational Dilated Wavelet Transform on Motor Imagery EEG Decoding with Deep Learning Models",
+      "authors": [
+        "Marco Siino",
+        "Giuseppe Bonomo",
+        "Rosario Sorbello",
+        "Ilenia Tinnirello"
+      ],
+      "year": 2025,
+      "journal": "arXiv (cs.HC)",
+      "doi": null,
+      "url": "https://arxiv.org/abs/2510.09242",
+      "abstract": "Evaluates RDWT preprocessing across four architectures (EEGNet, ShallowConvNet, MBEEG_SENet, EEGTCNet), showing consistent improvements on non-stationary recordings.",
+      "citation_count": null,
+      "sources_found_in": [
+        "arxiv"
+      ],
+      "arxiv_id": "2510.09242",
+      "found_via": "Q4",
+      "cluster": "eeg_dl_decoding",
+      "id": "paper_034",
+      "is_seed_paper": false,
+      "references": [
+        "paper_019",
+        "paper_021"
+      ],
+      "cited_by": [],
+      "citation_network": {
+        "in_degree": 0,
+        "out_degree": 2,
+        "is_hub": false,
+        "cluster": "eeg_dl_decoding"
+      }
+    },
+    {
+      "title": "Toward Adaptive BCIs: Enhancing Decoding Stability via User State-Aware EEG Filtering",
+      "authors": [
+        "Yeon-Woo Choi",
+        "Hye-Bin Shin",
+        "Dan Li"
+      ],
+      "year": 2025,
+      "journal": "arXiv (eess.SP)",
+      "doi": null,
+      "url": "https://arxiv.org/abs/2511.07891",
+      "abstract": "Introduces a framework that estimates cognitive states from EEG and applies adaptive weighting to filter unreliable segments, improving classification accuracy and stability.",
+      "citation_count": null,
+      "sources_found_in": [
+        "arxiv"
+      ],
+      "arxiv_id": "2511.07891",
+      "found_via": "Q1",
+      "cluster": "eeg_dl_decoding",
+      "id": "paper_035",
+      "is_seed_paper": false,
+      "references": [
+        "paper_019",
+        "paper_021"
+      ],
+      "cited_by": [],
+      "citation_network": {
+        "in_degree": 0,
+        "out_degree": 2,
+        "is_hub": false,
+        "cluster": "eeg_dl_decoding"
+      }
+    },
+    {
+      "title": "EEG Foundation Models: Progresses, Benchmarking, and Open Problems",
+      "authors": [
+        "Dingkun Liu",
+        "Yuheng Chen",
+        "Zhu Chen",
+        "Zhenyao Cui",
+        "Yaozhi Wen",
+        "Jiayu An",
+        "Jingwei Luo",
+        "Dongrui Wu"
+      ],
+      "year": 2026,
+      "journal": "arXiv (cs.LG)",
+      "doi": null,
+      "url": "https://arxiv.org/abs/2601.17883",
+      "abstract": "Comprehensive review of 50 EEG foundation models with taxonomy of preprocessing choices, architectures, and evaluation across nine BCI paradigms.",
+      "citation_count": null,
+      "sources_found_in": [
+        "arxiv"
+      ],
+      "arxiv_id": "2601.17883",
+      "found_via": "Q4",
+      "cluster": "eeg_foundation_model",
+      "id": "paper_036",
+      "is_seed_paper": false,
+      "references": [
+        "paper_040",
+        "paper_041",
+        "paper_043"
+      ],
+      "cited_by": [],
+      "citation_network": {
+        "in_degree": 0,
+        "out_degree": 3,
+        "is_hub": false,
+        "cluster": "eeg_foundation_model"
+      }
+    },
+    {
+      "title": "REVE: A Foundation Model for EEG -- Adapting to Any Setup with Large-Scale Pretraining on 25,000 Subjects",
+      "authors": [
+        "Yassine El Ouahidi",
+        "Jonathan Lys",
+        "Philipp Thölke",
+        "Nicolas Farrugia",
+        "Bastien Pasdeloup",
+        "Vincent Gripon",
+        "Karim Jerbi",
+        "Giulia Lioi"
+      ],
+      "year": 2025,
+      "journal": "arXiv (cs.LG)",
+      "doi": null,
+      "url": "https://arxiv.org/abs/2510.21585",
+      "abstract": "Largest EEG pretraining effort to date utilizing over 60,000 hours of data from 92 datasets across 25,000 subjects, with 4D positional encoding achieving SOTA on 10 downstream EEG tasks.",
+      "citation_count": null,
+      "sources_found_in": [
+        "arxiv"
+      ],
+      "arxiv_id": "2510.21585",
+      "found_via": "Q4",
+      "cluster": "eeg_foundation_model",
+      "id": "paper_037",
+      "is_seed_paper": false,
+      "references": [
+        "paper_040"
+      ],
+      "cited_by": [],
+      "citation_network": {
+        "in_degree": 0,
+        "out_degree": 1,
+        "is_hub": false,
+        "cluster": "eeg_foundation_model"
+      }
+    },
+    {
+      "title": "Large Cognition Model: Towards Pretrained EEG Foundation Model",
+      "authors": [
+        "Chi-Sheng Chen",
+        "Ying-Jung Chen",
+        "Aidan Hung-Wen Tsai"
+      ],
+      "year": 2025,
+      "journal": "arXiv (eess.SP)",
+      "doi": null,
+      "url": "https://arxiv.org/abs/2502.17464",
+      "abstract": "Transformer-based foundation model designed for generalization across diverse EEG datasets with temporal and spectral attention mechanisms.",
+      "citation_count": null,
+      "sources_found_in": [
+        "arxiv"
+      ],
+      "arxiv_id": "2502.17464",
+      "found_via": "Q4",
+      "cluster": "eeg_foundation_model",
+      "id": "paper_038",
+      "is_seed_paper": false,
+      "references": [
+        "paper_040"
+      ],
+      "cited_by": [],
+      "citation_network": {
+        "in_degree": 0,
+        "out_degree": 1,
+        "is_hub": false,
+        "cluster": "eeg_foundation_model"
+      }
+    },
+    {
+      "title": "BrainOmni: A Brain Foundation Model for Unified EEG and MEG Signals",
+      "authors": [
+        "Qinfan Xiao",
+        "Ziyun Cui",
+        "Chi Zhang",
+        "Siqi Chen",
+        "Wen Wu",
+        "Andrew Thwaites",
+        "Alexandra Woolgar",
+        "Bowen Zhou",
+        "Chao Zhang"
+      ],
+      "year": 2025,
+      "journal": "arXiv (eess.SP)",
+      "doi": null,
+      "url": "https://arxiv.org/abs/2505.18185",
+      "abstract": "First foundation model supporting both EEG and MEG through a novel BrainTokenizer with spatial-temporal quantization, curated from 1,997 hours of EEG and 656 hours of MEG data.",
+      "citation_count": null,
+      "sources_found_in": [
+        "arxiv"
+      ],
+      "arxiv_id": "2505.18185",
+      "found_via": "Q4",
+      "cluster": "eeg_foundation_model",
+      "id": "paper_039",
+      "is_seed_paper": false,
+      "references": [
+        "paper_040"
+      ],
+      "cited_by": [],
+      "citation_network": {
+        "in_degree": 0,
+        "out_degree": 1,
+        "is_hub": false,
+        "cluster": "eeg_foundation_model"
+      }
+    },
+    {
+      "title": "EEGFormer: Towards Transferable and Interpretable Large-Scale EEG Foundation Model",
+      "authors": [
+        "Yuqi Chen",
+        "Kan Ren",
+        "Kaitao Song",
+        "Yansen Wang",
+        "Yifan Wang",
+        "Dongsheng Li",
+        "Lili Qiu"
+      ],
+      "year": 2024,
+      "journal": "arXiv (eess.SP)",
+      "doi": null,
+      "url": "https://arxiv.org/abs/2401.10278",
+      "abstract": "Early self-supervised EEG foundation model pretrained on large-scale compound EEG data, emphasizing transferability and interpretability.",
+      "citation_count": null,
+      "sources_found_in": [
+        "arxiv"
+      ],
+      "arxiv_id": "2401.10278",
+      "found_via": "Q4",
+      "cluster": "eeg_foundation_model",
+      "id": "paper_040",
+      "is_seed_paper": false,
+      "references": [],
+      "cited_by": [
+        "paper_036",
+        "paper_037",
+        "paper_038",
+        "paper_039",
+        "paper_041",
+        "paper_042",
+        "paper_043",
+        "paper_044",
+        "paper_045"
+      ],
+      "citation_network": {
+        "in_degree": 9,
+        "out_degree": 0,
+        "is_hub": true,
+        "cluster": "eeg_foundation_model"
+      }
+    },
+    {
+      "title": "A Simple Review of EEG Foundation Models: Datasets, Advancements and Future Perspectives",
+      "authors": [
+        "Junhong Lai",
+        "Jiyu Wei",
+        "Lin Yao",
+        "Yueming Wang"
+      ],
+      "year": 2025,
+      "journal": "arXiv (cs.LG)",
+      "doi": null,
+      "url": "https://arxiv.org/abs/2504.20069",
+      "abstract": "Comprehensive review of 14 early EEG foundation models analyzing methodologies, empirical findings, and research gaps, identifying key directions for future EEG-FMs.",
+      "citation_count": null,
+      "sources_found_in": [
+        "arxiv"
+      ],
+      "arxiv_id": "2504.20069",
+      "found_via": "Q4",
+      "cluster": "eeg_foundation_model",
+      "id": "paper_041",
+      "is_seed_paper": false,
+      "references": [
+        "paper_040"
+      ],
+      "cited_by": [
+        "paper_036"
+      ],
+      "citation_network": {
+        "in_degree": 1,
+        "out_degree": 1,
+        "is_hub": false,
+        "cluster": "eeg_foundation_model"
+      }
+    },
+    {
+      "title": "CBraMod-alternative: Leveraging Generic Time Series Foundation Models for EEG Classification",
+      "authors": [
+        "Théo Gnassounou",
+        "Yessin Moakher",
+        "Shifeng Xie",
+        "Vasilii Feofanov",
+        "Ievgen Redko"
+      ],
+      "year": 2025,
+      "journal": "arXiv (cs.LG)",
+      "doi": null,
+      "url": "https://arxiv.org/abs/2510.27522",
+      "abstract": "Demonstrates that generalist time series foundation models effectively transfer to EEG tasks, sometimes outperforming EEG-specific models on motor imagery and sleep staging.",
+      "citation_count": null,
+      "sources_found_in": [
+        "arxiv"
+      ],
+      "arxiv_id": "2510.27522",
+      "found_via": "Q5",
+      "cluster": "eeg_foundation_model",
+      "id": "paper_042",
+      "is_seed_paper": false,
+      "references": [
+        "paper_040"
+      ],
+      "cited_by": [],
+      "citation_network": {
+        "in_degree": 0,
+        "out_degree": 1,
+        "is_hub": false,
+        "cluster": "eeg_foundation_model"
+      }
+    },
+    {
+      "title": "NeuroTTT: Bridging Pretraining-Downstream Task Misalignment in EEG Foundation Models via Test-Time Training",
+      "authors": [
+        "Suli Wang",
+        "Yangshen Deng",
+        "Zhenghua Bao",
+        "Xinyu Zhan",
+        "Yiqun Duan"
+      ],
+      "year": 2025,
+      "journal": "arXiv (cs.LG)",
+      "doi": null,
+      "url": "https://arxiv.org/abs/2509.26301",
+      "abstract": "Addresses alignment gaps between pretraining objectives and downstream BCI tasks through domain-specific self-supervised fine-tuning combined with test-time training.",
+      "citation_count": null,
+      "sources_found_in": [
+        "arxiv"
+      ],
+      "arxiv_id": "2509.26301",
+      "found_via": "Q4",
+      "cluster": "eeg_foundation_model",
+      "id": "paper_043",
+      "is_seed_paper": false,
+      "references": [
+        "paper_040"
+      ],
+      "cited_by": [
+        "paper_036"
+      ],
+      "citation_network": {
+        "in_degree": 1,
+        "out_degree": 1,
+        "is_hub": false,
+        "cluster": "eeg_foundation_model"
+      }
+    },
+    {
+      "title": "LEAF: Language-EEG Aligned Foundation Model for Brain-Computer Interfaces",
+      "authors": [
+        "Muyun Jiang",
+        "Shuailei Zhang",
+        "Zhenjie Yang",
+        "Mengjun Wu",
+        "Weibang Jiang",
+        "Zhiwei Guo",
+        "Wei Zhang",
+        "Rui Liu",
+        "Shangen Zhang",
+        "Yong Li",
+        "Yi Ding",
+        "Cuntai Guan"
+      ],
+      "year": 2025,
+      "journal": "arXiv (cs.LG)",
+      "doi": null,
+      "url": "https://arxiv.org/abs/2509.24302",
+      "abstract": "Integrates language instructions as semantic guidance through joint Spectral-Temporal Reconstruction framework and Instruction-conditioned Q-Former, SOTA on 12 of 16 datasets.",
+      "citation_count": null,
+      "sources_found_in": [
+        "arxiv"
+      ],
+      "arxiv_id": "2509.24302",
+      "found_via": "Q4",
+      "cluster": "eeg_foundation_model",
+      "id": "paper_044",
+      "is_seed_paper": false,
+      "references": [
+        "paper_040"
+      ],
+      "cited_by": [],
+      "citation_network": {
+        "in_degree": 0,
+        "out_degree": 1,
+        "is_hub": false,
+        "cluster": "eeg_foundation_model"
+      }
+    },
+    {
+      "title": "EEG-X: Device-Agnostic and Noise-Robust Foundation Model for EEG",
+      "authors": [
+        "Navid Mohammadi Foumani",
+        "Soheila Ghane",
+        "Nam Nguyen",
+        "Mahsa Salehi",
+        "Geoffrey I. Webb",
+        "Geoffrey Mackellar"
+      ],
+      "year": 2025,
+      "journal": "arXiv (cs.LG)",
+      "doi": null,
+      "url": "https://arxiv.org/abs/2511.08861",
+      "abstract": "Addresses device variability and low SNR through location-based channel embeddings and noise-aware masking strategies; dictionary-inspired convolutional transformation focuses on neural activity rather than artifacts.",
+      "citation_count": null,
+      "sources_found_in": [
+        "arxiv"
+      ],
+      "arxiv_id": "2511.08861",
+      "found_via": "Q4",
+      "cluster": "eeg_foundation_model",
+      "id": "paper_045",
+      "is_seed_paper": false,
+      "references": [
+        "paper_040"
+      ],
+      "cited_by": [],
+      "citation_network": {
+        "in_degree": 0,
+        "out_degree": 1,
+        "is_hub": false,
+        "cluster": "eeg_foundation_model"
+      }
+    },
+    {
+      "title": "The PREP pipeline: standardized preprocessing for large-scale EEG analysis",
+      "authors": [
+        "Nima Bigdely-Shamlo",
+        "Tim Mullen",
+        "Christian Kothe",
+        "Kyung-min Su",
+        "Kay A. Robbins"
+      ],
+      "year": 2015,
+      "journal": "Frontiers in Neuroinformatics",
+      "doi": "10.3389/fninf.2015.00016",
+      "url": "https://doi.org/10.3389/fninf.2015.00016",
+      "abstract": null,
+      "citation_count": 1366,
+      "sources_found_in": [
+        "openalex"
+      ],
+      "openalex_id": "W1525254066",
+      "found_via": "Q2",
+      "cluster": "eeg_preprocessing_expert",
+      "id": "paper_046",
+      "is_seed_paper": false,
+      "references": [
+        "paper_047",
+        "paper_049"
+      ],
+      "cited_by": [
+        "paper_011",
+        "paper_012",
+        "paper_013",
+        "paper_014",
+        "paper_015",
+        "paper_016",
+        "paper_017",
+        "paper_018",
+        "paper_048",
+        "paper_051",
+        "paper_053",
+        "paper_055",
+        "paper_056",
+        "paper_057",
+        "paper_058",
+        "paper_059",
+        "paper_060",
+        "paper_061",
+        "paper_062"
+      ],
+      "citation_network": {
+        "in_degree": 19,
+        "out_degree": 2,
+        "is_hub": true,
+        "cluster": "eeg_preprocessing_expert"
+      }
+    },
+    {
+      "title": "ADJUST: An Automatic EEG Artifact Detector based on the joint use of spatial and temporal features",
+      "authors": [
+        "A. Mognon",
+        "J. Jovicich",
+        "L. Bruzzone",
+        "M. Buiatti"
+      ],
+      "year": 2011,
+      "journal": "Psychophysiology",
+      "doi": "10.1111/j.1469-8986.2010.01061.x",
+      "url": "https://doi.org/10.1111/j.1469-8986.2010.01061.x",
+      "abstract": null,
+      "citation_count": 1246,
+      "sources_found_in": [
+        "semantic_scholar"
+      ],
+      "found_via": "snowball",
+      "cluster": "eeg_preprocessing_expert",
+      "id": "paper_047",
+      "is_seed_paper": false,
+      "references": [
+        "paper_049"
+      ],
+      "cited_by": [
+        "paper_011",
+        "paper_012",
+        "paper_013",
+        "paper_014",
+        "paper_015",
+        "paper_016",
+        "paper_017",
+        "paper_018",
+        "paper_046",
+        "paper_048",
+        "paper_050",
+        "paper_051",
+        "paper_052",
+        "paper_053",
+        "paper_054",
+        "paper_055",
+        "paper_056",
+        "paper_057",
+        "paper_058",
+        "paper_059",
+        "paper_060",
+        "paper_061",
+        "paper_062"
+      ],
+      "citation_network": {
+        "in_degree": 23,
+        "out_degree": 1,
+        "is_hub": true,
+        "cluster": "eeg_preprocessing_expert"
+      }
+    },
+    {
+      "title": "NeuroKit2: A Python toolbox for neurophysiological signal processing",
+      "authors": [
+        "Dominique Makowski",
+        "Tam Pham",
+        "Zen Juen Lau",
+        "Jan C. Brammer",
+        "François Lespinasse",
+        "Hung Pham",
+        "Christopher Schölzel",
+        "Shen-Hsing Annabel Chen"
+      ],
+      "year": 2021,
+      "journal": "Behavior Research Methods",
+      "doi": "10.3758/s13428-020-01516-y",
+      "url": "https://doi.org/10.3758/s13428-020-01516-y",
+      "abstract": null,
+      "citation_count": 1204,
+      "sources_found_in": [
+        "openalex"
+      ],
+      "openalex_id": "W3127637041",
+      "found_via": "Q1",
+      "cluster": "eeg_preprocessing_expert",
+      "id": "paper_048",
+      "is_seed_paper": false,
+      "references": [
+        "paper_046",
+        "paper_047",
+        "paper_049",
+        "paper_051",
+        "paper_053"
+      ],
+      "cited_by": [
+        "paper_012",
+        "paper_014",
+        "paper_015",
+        "paper_016",
+        "paper_017"
+      ],
+      "citation_network": {
+        "in_degree": 5,
+        "out_degree": 5,
+        "is_hub": true,
+        "cluster": "eeg_preprocessing_expert"
+      }
+    },
+    {
+      "title": "FASTER: Fully Automated Statistical Thresholding for EEG Artifact Rejection",
+      "authors": [
+        "H. Nolan",
+        "R. Whelan",
+        "R. Reilly"
+      ],
+      "year": 2010,
+      "journal": "Journal of Neuroscience Methods",
+      "doi": "10.1016/j.jneumeth.2010.07.015",
+      "url": "https://doi.org/10.1016/j.jneumeth.2010.07.015",
+      "abstract": null,
+      "citation_count": 1022,
+      "sources_found_in": [
+        "semantic_scholar"
+      ],
+      "found_via": "snowball",
+      "cluster": "eeg_preprocessing_expert",
+      "id": "paper_049",
+      "is_seed_paper": false,
+      "references": [],
+      "cited_by": [
+        "paper_011",
+        "paper_012",
+        "paper_013",
+        "paper_014",
+        "paper_015",
+        "paper_016",
+        "paper_017",
+        "paper_018",
+        "paper_046",
+        "paper_047",
+        "paper_048",
+        "paper_050",
+        "paper_051",
+        "paper_052",
+        "paper_053",
+        "paper_054",
+        "paper_055",
+        "paper_056",
+        "paper_057",
+        "paper_058",
+        "paper_059",
+        "paper_060",
+        "paper_061",
+        "paper_062"
+      ],
+      "citation_network": {
+        "in_degree": 24,
+        "out_degree": 0,
+        "is_hub": true,
+        "cluster": "eeg_preprocessing_expert"
+      }
+    },
+    {
+      "title": "Digital Filter Design for Electrophysiological Data – a Practical Approach",
+      "authors": [
+        "A. Widmann",
+        "E. Schröger",
+        "B. Maess"
+      ],
+      "year": 2015,
+      "journal": "Journal of Neuroscience Methods",
+      "doi": "10.1016/j.jneumeth.2014.08.002",
+      "url": "https://doi.org/10.1016/j.jneumeth.2014.08.002",
+      "abstract": null,
+      "citation_count": 621,
+      "sources_found_in": [
+        "semantic_scholar"
+      ],
+      "found_via": "snowball",
+      "cluster": "eeg_preprocessing_expert",
+      "id": "paper_050",
+      "is_seed_paper": false,
+      "references": [
+        "paper_047",
+        "paper_049"
+      ],
+      "cited_by": [
+        "paper_011",
+        "paper_012",
+        "paper_013",
+        "paper_014",
+        "paper_015",
+        "paper_016",
+        "paper_017",
+        "paper_018"
+      ],
+      "citation_network": {
+        "in_degree": 8,
+        "out_degree": 2,
+        "is_hub": true,
+        "cluster": "eeg_preprocessing_expert"
+      }
+    },
+    {
+      "title": "The Harvard Automated Processing Pipeline for Electroencephalography (HAPPE): Standardized Processing Software for Developmental and High-Artifact Data",
+      "authors": [
+        "Laurel J. Gabard-Durnam",
+        "Adriana S. Méndez Leal",
+        "Carol L. Wilkinson",
+        "April R. Levin"
+      ],
+      "year": 2018,
+      "journal": "Frontiers in Neuroscience",
+      "doi": "10.3389/fnins.2018.00097",
+      "url": "https://doi.org/10.3389/fnins.2018.00097",
+      "abstract": null,
+      "citation_count": 540,
+      "sources_found_in": [
+        "openalex"
+      ],
+      "openalex_id": "W2792847701",
+      "found_via": "Q2",
+      "cluster": "eeg_preprocessing_expert",
+      "id": "paper_051",
+      "is_seed_paper": false,
+      "references": [
+        "paper_046",
+        "paper_047",
+        "paper_049"
+      ],
+      "cited_by": [
+        "paper_048",
+        "paper_055",
+        "paper_058",
+        "paper_059",
+        "paper_060",
+        "paper_061",
+        "paper_062"
+      ],
+      "citation_network": {
+        "in_degree": 7,
+        "out_degree": 3,
+        "is_hub": true,
+        "cluster": "eeg_preprocessing_expert"
+      }
+    },
+    {
+      "title": "BCILAB: A Platform for Brain-Computer Interface Development",
+      "authors": [
+        "C. Kothe",
+        "S. Makeig"
+      ],
+      "year": 2013,
+      "journal": "Journal of Neural Engineering",
+      "doi": "10.1088/1741-2560/10/5/056014",
+      "url": "https://doi.org/10.1088/1741-2560/10/5/056014",
+      "abstract": null,
+      "citation_count": 370,
+      "sources_found_in": [
+        "semantic_scholar"
+      ],
+      "found_via": "snowball",
+      "cluster": "eeg_preprocessing_expert",
+      "id": "paper_052",
+      "is_seed_paper": false,
+      "references": [
+        "paper_047",
+        "paper_049"
+      ],
+      "cited_by": [],
+      "citation_network": {
+        "in_degree": 0,
+        "out_degree": 2,
+        "is_hub": false,
+        "cluster": "eeg_preprocessing_expert"
+      }
+    },
+    {
+      "title": "Evaluation of Artifact Subspace Reconstruction for Automatic EEG Artifact Removal",
+      "authors": [
+        "Chi-Yuan Chang",
+        "Sheng-Hsiou Hsu",
+        "Luca Pion-Tonachini",
+        "Tzyy-Ping Jung"
+      ],
+      "year": 2018,
+      "journal": "2018 40th Annual International Conference of the IEEE EMBC",
+      "doi": "10.1109/embc.2018.8512547",
+      "url": "https://doi.org/10.1109/embc.2018.8512547",
+      "abstract": null,
+      "citation_count": 339,
+      "sources_found_in": [
+        "openalex"
+      ],
+      "openalex_id": "W2899414240",
+      "found_via": "Q2",
+      "cluster": "eeg_preprocessing_expert",
+      "id": "paper_053",
+      "is_seed_paper": false,
+      "references": [
+        "paper_046",
+        "paper_047",
+        "paper_049"
+      ],
+      "cited_by": [
+        "paper_011",
+        "paper_012",
+        "paper_013",
+        "paper_014",
+        "paper_015",
+        "paper_016",
+        "paper_017",
+        "paper_018",
+        "paper_048",
+        "paper_055",
+        "paper_058",
+        "paper_059",
+        "paper_060",
+        "paper_061",
+        "paper_062"
+      ],
+      "citation_network": {
+        "in_degree": 15,
+        "out_degree": 3,
+        "is_hub": true,
+        "cluster": "eeg_preprocessing_expert"
+      }
+    },
+    {
+      "title": "How Inappropriate High-Pass Filters Can Produce Artifactual Effects and Incorrect Conclusions in ERP Studies",
+      "authors": [
+        "D. Tanner",
+        "K. Morgan-Short",
+        "S. Luck"
+      ],
+      "year": 2015,
+      "journal": "Psychophysiology",
+      "doi": "10.1111/psyp.12437",
+      "url": "https://doi.org/10.1111/psyp.12437",
+      "abstract": null,
+      "citation_count": 312,
+      "sources_found_in": [
+        "semantic_scholar"
+      ],
+      "found_via": "snowball",
+      "cluster": "eeg_preprocessing_expert",
+      "id": "paper_054",
+      "is_seed_paper": false,
+      "references": [
+        "paper_047",
+        "paper_049"
+      ],
+      "cited_by": [],
+      "citation_network": {
+        "in_degree": 0,
+        "out_degree": 2,
+        "is_hub": false,
+        "cluster": "eeg_preprocessing_expert"
+      }
+    },
+    {
+      "title": "EEG is better left alone",
+      "authors": [
+        "Arnaud Delorme"
+      ],
+      "year": 2023,
+      "journal": "Scientific Reports",
+      "doi": "10.1038/s41598-023-27528-0",
+      "url": "https://doi.org/10.1038/s41598-023-27528-0",
+      "abstract": "With the exceptions of high-pass filtering and bad channel interpolation, automated data corrections had no effect or significantly decreased signal quality.",
+      "citation_count": 214,
+      "sources_found_in": [
+        "openalex"
+      ],
+      "openalex_id": "W4319826315",
+      "found_via": "Q1",
+      "cluster": "eeg_preprocessing_expert",
+      "id": "paper_055",
+      "is_seed_paper": false,
+      "references": [
+        "paper_046",
+        "paper_047",
+        "paper_049",
+        "paper_051",
+        "paper_053"
+      ],
+      "cited_by": [],
+      "citation_network": {
+        "in_degree": 0,
+        "out_degree": 5,
+        "is_hub": false,
+        "cluster": "eeg_preprocessing_expert"
+      }
+    },
+    {
+      "title": "Automatic and robust noise suppression in EEG and MEG: The SOUND algorithm",
+      "authors": [
+        "Tuomas P. Mutanen",
+        "Johanna Metsomaa",
+        "Sara Liljander",
+        "Risto J. Ilmoniemi"
+      ],
+      "year": 2018,
+      "journal": "NeuroImage",
+      "doi": "10.1016/j.neuroimage.2017.10.021",
+      "url": "https://doi.org/10.1016/j.neuroimage.2017.10.021",
+      "abstract": null,
+      "citation_count": 172,
+      "sources_found_in": [
+        "openalex"
+      ],
+      "openalex_id": "W2767137498",
+      "found_via": "Q2",
+      "cluster": "eeg_preprocessing_expert",
+      "id": "paper_056",
+      "is_seed_paper": false,
+      "references": [
+        "paper_046",
+        "paper_047",
+        "paper_049"
+      ],
+      "cited_by": [],
+      "citation_network": {
+        "in_degree": 0,
+        "out_degree": 3,
+        "is_hub": false,
+        "cluster": "eeg_preprocessing_expert"
+      }
+    },
+    {
+      "title": "A Reproducible MEG/EEG Group Study With the MNE Software: Recommendations, Quality Assessments, and Good Practices",
+      "authors": [
+        "Mainak Jas",
+        "Eric B. Larson",
+        "Denis A. Engemann",
+        "Jaakko Leppäkangas",
+        "Samu Taulu",
+        "Matti Hämäläinen",
+        "Alexandre Gramfort"
+      ],
+      "year": 2018,
+      "journal": "Frontiers in Neuroscience",
+      "doi": "10.3389/fnins.2018.00530",
+      "url": "https://doi.org/10.3389/fnins.2018.00530",
+      "abstract": null,
+      "citation_count": 138,
+      "sources_found_in": [
+        "openalex"
+      ],
+      "openalex_id": "W2886905122",
+      "found_via": "Q2",
+      "cluster": "eeg_preprocessing_expert",
+      "id": "paper_057",
+      "is_seed_paper": false,
+      "references": [
+        "paper_046",
+        "paper_047",
+        "paper_049"
+      ],
+      "cited_by": [],
+      "citation_network": {
+        "in_degree": 0,
+        "out_degree": 3,
+        "is_hub": false,
+        "cluster": "eeg_preprocessing_expert"
+      }
+    },
+    {
+      "title": "Good scientific practice in EEG and MEG research: Progress and perspectives",
+      "authors": [
+        "Guiomar Niso",
+        "Laurens R. Krol",
+        "Etienne Combrisson",
+        "Anne-Sophie Dubarry",
+        "et al."
+      ],
+      "year": 2022,
+      "journal": "NeuroImage",
+      "doi": "10.1016/j.neuroimage.2022.119056",
+      "url": "https://doi.org/10.1016/j.neuroimage.2022.119056",
+      "abstract": null,
+      "citation_count": 56,
+      "sources_found_in": [
+        "openalex"
+      ],
+      "openalex_id": "W4220935930",
+      "found_via": "Q2",
+      "cluster": "eeg_preprocessing_expert",
+      "id": "paper_058",
+      "is_seed_paper": false,
+      "references": [
+        "paper_046",
+        "paper_047",
+        "paper_049",
+        "paper_051",
+        "paper_053"
+      ],
+      "cited_by": [],
+      "citation_network": {
+        "in_degree": 0,
+        "out_degree": 5,
+        "is_hub": false,
+        "cluster": "eeg_preprocessing_expert"
+      }
+    },
+    {
+      "title": "Open science in psychophysiology: An overview of challenges and emerging solutions",
+      "authors": [
+        "Sherona Garrett-Ruffin",
+        "Alexandra Cowden Hindash",
+        "Antonia N. Kaczkurkin",
+        "Ryan P. Mears",
+        "Santiago Morales",
+        "Katharina Paul",
+        "Yuri G. Pavlov",
+        "Andreas Keil"
+      ],
+      "year": 2021,
+      "journal": "International Journal of Psychophysiology",
+      "doi": "10.1016/j.ijpsycho.2021.02.005",
+      "url": "https://doi.org/10.1016/j.ijpsycho.2021.02.005",
+      "abstract": null,
+      "citation_count": 54,
+      "sources_found_in": [
+        "openalex"
+      ],
+      "openalex_id": "W3128884215",
+      "found_via": "Q2",
+      "cluster": "eeg_preprocessing_expert",
+      "id": "paper_059",
+      "is_seed_paper": false,
+      "references": [
+        "paper_046",
+        "paper_047",
+        "paper_049",
+        "paper_051",
+        "paper_053"
+      ],
+      "cited_by": [],
+      "citation_network": {
+        "in_degree": 0,
+        "out_degree": 5,
+        "is_hub": false,
+        "cluster": "eeg_preprocessing_expert"
+      }
+    },
+    {
+      "title": "A Comprehensive Survey of EEG Preprocessing Methods for Cognitive Load Assessment",
+      "authors": [
+        "Konstantina Kyriaki",
+        "Dimitrios Koukopoulos",
+        "Christos Fidas"
+      ],
+      "year": 2024,
+      "journal": "IEEE Access",
+      "doi": "10.1109/access.2024.3360328",
+      "url": "https://doi.org/10.1109/access.2024.3360328",
+      "abstract": null,
+      "citation_count": 27,
+      "sources_found_in": [
+        "openalex"
+      ],
+      "openalex_id": "W4391341420",
+      "found_via": "Q1",
+      "cluster": "eeg_preprocessing_expert",
+      "id": "paper_060",
+      "is_seed_paper": false,
+      "references": [
+        "paper_046",
+        "paper_047",
+        "paper_049",
+        "paper_051",
+        "paper_053"
+      ],
+      "cited_by": [],
+      "citation_network": {
+        "in_degree": 0,
+        "out_degree": 5,
+        "is_hub": false,
+        "cluster": "eeg_preprocessing_expert"
+      }
+    },
+    {
+      "title": "The more, the better? Evaluating the role of EEG preprocessing for deep learning applications",
+      "authors": [
+        "Federico Del Pup",
+        "Andrea Zanola",
+        "Louis Fabrice Tshimanga",
+        "Alessandra Bertoldo",
+        "Manfredo Atzori"
+      ],
+      "year": 2024,
+      "journal": "arXiv (eess.SP)",
+      "doi": null,
+      "url": "https://arxiv.org/abs/2411.18392",
+      "abstract": "Investigates preprocessing impact across 4800 training configurations, finding that raw data generally leads to underperforming models and minimal pipelines without artifact handling sometimes outperform complex methods.",
+      "citation_count": null,
+      "sources_found_in": [
+        "arxiv"
+      ],
+      "arxiv_id": "2411.18392",
+      "found_via": "Q1",
+      "cluster": "eeg_preprocessing_expert",
+      "id": "paper_061",
+      "is_seed_paper": false,
+      "references": [
+        "paper_046",
+        "paper_047",
+        "paper_049",
+        "paper_051",
+        "paper_053"
+      ],
+      "cited_by": [
+        "paper_014",
+        "paper_015"
+      ],
+      "citation_network": {
+        "in_degree": 2,
+        "out_degree": 5,
+        "is_hub": false,
+        "cluster": "eeg_preprocessing_expert"
+      }
+    },
+    {
+      "title": "Does Re-referencing Matter? Large Laplacian Filter Optimizes Single-Trial P300 BCI Performance",
+      "authors": [
+        "Eva Guttmann-Flury",
+        "Jian Zhao",
+        "Mohamad Sawan"
+      ],
+      "year": 2025,
+      "journal": "arXiv (q-bio.NC)",
+      "doi": null,
+      "url": "https://arxiv.org/abs/2510.10733",
+      "abstract": "Systematically evaluates re-referencing strategies (CAR, Laplacian filters), showing large Laplacian achieves best P300 peak classification accuracy.",
+      "citation_count": null,
+      "sources_found_in": [
+        "arxiv"
+      ],
+      "arxiv_id": "2510.10733",
+      "found_via": "Q1",
+      "cluster": "eeg_preprocessing_expert",
+      "id": "paper_062",
+      "is_seed_paper": false,
+      "references": [
+        "paper_046",
+        "paper_047",
+        "paper_049",
+        "paper_051",
+        "paper_053"
+      ],
+      "cited_by": [],
+      "citation_network": {
+        "in_degree": 0,
+        "out_degree": 5,
+        "is_hub": false,
+        "cluster": "eeg_preprocessing_expert"
+      }
+    },
+    {
+      "title": "Chain of Thought Prompting Elicits Reasoning in Large Language Models",
+      "authors": [
+        "Jason Wei",
+        "Xuezhi Wang",
+        "Dale Schuurmans",
+        "Maarten Bosma",
+        "Ed H. Chi",
+        "Fei Xia",
+        "Quoc Le",
+        "Denny Zhou"
+      ],
+      "year": 2022,
+      "journal": "NeurIPS 2022 / arXiv",
+      "doi": null,
+      "url": "https://arxiv.org/abs/2201.11903",
+      "abstract": "Demonstrates how generating intermediate reasoning steps significantly improves LLM performance on complex reasoning tasks through few-shot exemplars.",
+      "citation_count": 17254,
+      "sources_found_in": [
+        "semantic_scholar"
+      ],
+      "arxiv_id": "2201.11903",
+      "found_via": "snowball",
+      "cluster": "llm_agent_mechanism",
+      "id": "paper_063",
+      "is_seed_paper": true,
+      "references": [],
+      "cited_by": [
+        "paper_067",
+        "paper_068",
+        "paper_069",
+        "paper_070",
+        "paper_071",
+        "paper_072",
+        "paper_073",
+        "paper_074",
+        "paper_075",
+        "paper_076"
+      ],
+      "citation_network": {
+        "in_degree": 10,
+        "out_degree": 0,
+        "is_hub": true,
+        "cluster": "llm_agent_mechanism"
+      }
+    },
+    {
+      "title": "ReAct: Synergizing Reasoning and Acting in Language Models",
+      "authors": [
+        "Shunyu Yao",
+        "Jeffrey Zhao",
+        "Dian Yu",
+        "Nan Du",
+        "Izhak Shafran",
+        "Karthik Narasimhan",
+        "Yuan Cao"
+      ],
+      "year": 2022,
+      "journal": "ICLR 2023 / arXiv",
+      "doi": null,
+      "url": "https://arxiv.org/abs/2210.03629",
+      "abstract": "Explores interleaved reasoning traces and task-specific actions, applying this approach to question answering, fact verification, and interactive decision-making benchmarks.",
+      "citation_count": 7022,
+      "sources_found_in": [
+        "semantic_scholar"
+      ],
+      "semantic_scholar_id": "99832586d55f540f603637e458a292406a0ed75d",
+      "arxiv_id": "2210.03629",
+      "found_via": "Q3",
+      "cluster": "llm_agent_mechanism",
+      "id": "paper_064",
+      "is_seed_paper": true,
+      "references": [],
+      "cited_by": [
+        "paper_067",
+        "paper_068",
+        "paper_069",
+        "paper_070",
+        "paper_071",
+        "paper_072",
+        "paper_073",
+        "paper_074",
+        "paper_075",
+        "paper_076",
+        "paper_077",
+        "paper_078",
+        "paper_079",
+        "paper_080",
+        "paper_081",
+        "paper_082",
+        "paper_083",
+        "paper_084",
+        "paper_085",
+        "paper_086",
+        "paper_087",
+        "paper_088",
+        "paper_089",
+        "paper_090",
+        "paper_091",
+        "paper_092",
+        "paper_093"
+      ],
+      "citation_network": {
+        "in_degree": 27,
+        "out_degree": 0,
+        "is_hub": true,
+        "cluster": "llm_agent_mechanism"
+      }
+    },
+    {
+      "title": "Large Language Models are Zero-Shot Reasoners",
+      "authors": [
+        "Takeshi Kojima",
+        "Shixiang Gu",
+        "Machel Reid",
+        "Yutaka Matsuo",
+        "Yusuke Iwasawa"
+      ],
+      "year": 2022,
+      "journal": "NeurIPS 2022 / arXiv",
+      "doi": null,
+      "url": "https://arxiv.org/abs/2205.11916",
+      "abstract": "Shows LLMs achieve strong zero-shot reasoning by simply prompting to 'think step by step' across diverse reasoning benchmarks.",
+      "citation_count": 6828,
+      "sources_found_in": [
+        "semantic_scholar"
+      ],
+      "arxiv_id": "2205.11916",
+      "found_via": "snowball",
+      "cluster": "llm_agent_mechanism",
+      "id": "paper_065",
+      "is_seed_paper": true,
+      "references": [],
+      "cited_by": [],
+      "citation_network": {
+        "in_degree": 0,
+        "out_degree": 0,
+        "is_hub": false,
+        "cluster": "llm_agent_mechanism"
+      }
+    },
+    {
+      "title": "Self-Consistency Improves Chain of Thought Reasoning in Language Models",
+      "authors": [
+        "Xuezhi Wang",
+        "Jason Wei",
+        "Dale Schuurmans",
+        "Quoc Le",
+        "Ed H. Chi",
+        "Denny Zhou"
+      ],
+      "year": 2022,
+      "journal": "ICLR 2023 / arXiv",
+      "doi": null,
+      "url": "https://arxiv.org/abs/2203.11171",
+      "abstract": "Proposes sampling diverse reasoning paths and selecting answers by marginalizing outputs, significantly improving performance on reasoning tasks.",
+      "citation_count": 6331,
+      "sources_found_in": [
+        "semantic_scholar"
+      ],
+      "arxiv_id": "2203.11171",
+      "found_via": "snowball",
+      "cluster": "llm_agent_mechanism",
+      "id": "paper_066",
+      "is_seed_paper": true,
+      "references": [],
+      "cited_by": [
+        "paper_067",
+        "paper_068",
+        "paper_069",
+        "paper_070",
+        "paper_071",
+        "paper_072",
+        "paper_073",
+        "paper_074",
+        "paper_075",
+        "paper_076"
+      ],
+      "citation_network": {
+        "in_degree": 10,
+        "out_degree": 0,
+        "is_hub": true,
+        "cluster": "llm_agent_mechanism"
+      }
+    },
+    {
+      "title": "A Survey of Large Language Models",
+      "authors": [
+        "Wayne Xin Zhao",
+        "Kun Zhou",
+        "Junyi Li",
+        "Tianyi Tang",
+        "Xiaolei Wang",
+        "Yupeng Hou",
+        "et al."
+      ],
+      "year": 2023,
+      "journal": "arXiv",
+      "doi": "10.48550/arxiv.2303.18223",
+      "url": "https://arxiv.org/abs/2303.18223",
+      "abstract": null,
+      "citation_count": 1380,
+      "sources_found_in": [
+        "openalex"
+      ],
+      "openalex_id": "W4362515116",
+      "arxiv_id": "2303.18223",
+      "found_via": "Q3",
+      "cluster": "llm_agent_mechanism",
+      "id": "paper_067",
+      "is_seed_paper": true,
+      "references": [
+        "paper_063",
+        "paper_064",
+        "paper_066"
+      ],
+      "cited_by": [],
+      "citation_network": {
+        "in_degree": 0,
+        "out_degree": 3,
+        "is_hub": false,
+        "cluster": "llm_agent_mechanism"
+      }
+    },
+    {
+      "title": "A survey on large language model based autonomous agents",
+      "authors": [
+        "Lei Wang",
+        "Chen Ma",
+        "Xueyang Feng",
+        "Zeyu Zhang",
+        "Hao Yang",
+        "Jingsen Zhang",
+        "Zhiyuan Chen",
+        "Jiakai Tang",
+        "Xu Chen",
+        "Yankai Lin",
+        "Wayne Xin Zhao",
+        "Zhewei Wei",
+        "Ji-Rong Wen"
+      ],
+      "year": 2024,
+      "journal": "Frontiers of Computer Science",
+      "doi": "10.1007/s11704-024-40231-1",
+      "url": "https://doi.org/10.1007/s11704-024-40231-1",
+      "abstract": null,
+      "citation_count": 961,
+      "sources_found_in": [
+        "openalex"
+      ],
+      "openalex_id": "W4393065402",
+      "found_via": "Q3",
+      "cluster": "llm_agent_mechanism",
+      "id": "paper_068",
+      "is_seed_paper": false,
+      "references": [
+        "paper_063",
+        "paper_064",
+        "paper_066",
+        "paper_069",
+        "paper_070",
+        "paper_073"
+      ],
+      "cited_by": [],
+      "citation_network": {
+        "in_degree": 0,
+        "out_degree": 6,
+        "is_hub": false,
+        "cluster": "llm_agent_mechanism"
+      }
+    },
+    {
+      "title": "Tree of Thoughts: Deliberate Problem Solving with Large Language Models",
+      "authors": [
+        "Shunyu Yao",
+        "Dian Yu",
+        "Jeffrey Zhao",
+        "Izhak Shafran",
+        "Thomas L. Griffiths",
+        "Yuan Cao",
+        "Karthik Narasimhan"
+      ],
+      "year": 2023,
+      "journal": "NeurIPS 2023 / arXiv",
+      "doi": "10.48550/arxiv.2305.10601",
+      "url": "https://arxiv.org/abs/2305.10601",
+      "abstract": null,
+      "citation_count": 561,
+      "sources_found_in": [
+        "openalex"
+      ],
+      "openalex_id": "W4377130677",
+      "arxiv_id": "2305.10601",
+      "found_via": "Q3",
+      "cluster": "llm_agent_mechanism",
+      "id": "paper_069",
+      "is_seed_paper": false,
+      "references": [
+        "paper_063",
+        "paper_064",
+        "paper_066"
+      ],
+      "cited_by": [
+        "paper_068",
+        "paper_074",
+        "paper_075",
+        "paper_076"
+      ],
+      "citation_network": {
+        "in_degree": 4,
+        "out_degree": 3,
+        "is_hub": true,
+        "cluster": "llm_agent_mechanism"
+      }
+    },
+    {
+      "title": "Reflexion: Language Agents with Verbal Reinforcement Learning",
+      "authors": [
+        "Noah Shinn",
+        "Federico Cassano",
+        "Edward Berman",
+        "Ashwin Gopinath",
+        "Karthik Narasimhan",
+        "Shunyu Yao"
+      ],
+      "year": 2023,
+      "journal": "NeurIPS 2023 / arXiv",
+      "doi": "10.48550/arxiv.2303.11366",
+      "url": "https://arxiv.org/abs/2303.11366",
+      "abstract": "Language agents that learn from environmental feedback through verbal self-reflection rather than gradient updates.",
+      "citation_count": 259,
+      "sources_found_in": [
+        "openalex"
+      ],
+      "openalex_id": "W4353112996",
+      "arxiv_id": "2303.11366",
+      "found_via": "Q3",
+      "cluster": "llm_agent_mechanism",
+      "id": "paper_070",
+      "is_seed_paper": false,
+      "references": [
+        "paper_063",
+        "paper_064",
+        "paper_066"
+      ],
+      "cited_by": [
+        "paper_068",
+        "paper_074",
+        "paper_075",
+        "paper_076",
+        "paper_077",
+        "paper_078",
+        "paper_079",
+        "paper_080",
+        "paper_081",
+        "paper_082",
+        "paper_083",
+        "paper_084",
+        "paper_085",
+        "paper_086",
+        "paper_087",
+        "paper_088",
+        "paper_089",
+        "paper_091",
+        "paper_092",
+        "paper_093"
+      ],
+      "citation_network": {
+        "in_degree": 20,
+        "out_degree": 3,
+        "is_hub": true,
+        "cluster": "llm_agent_mechanism"
+      }
+    },
+    {
+      "title": "The Rise and Potential of Large Language Model Based Agents: A Survey",
+      "authors": [
+        "Zhiheng Xi",
+        "Wenxiang Chen",
+        "Xin Guo",
+        "Wei He",
+        "Yiwen Ding",
+        "et al."
+      ],
+      "year": 2023,
+      "journal": "arXiv",
+      "doi": "10.48550/arxiv.2309.07864",
+      "url": "https://arxiv.org/abs/2309.07864",
+      "abstract": null,
+      "citation_count": 247,
+      "sources_found_in": [
+        "openalex"
+      ],
+      "openalex_id": "W4386794445",
+      "arxiv_id": "2309.07864",
+      "found_via": "Q3",
+      "cluster": "llm_agent_mechanism",
+      "id": "paper_071",
+      "is_seed_paper": false,
+      "references": [
+        "paper_063",
+        "paper_064",
+        "paper_066"
+      ],
+      "cited_by": [],
+      "citation_network": {
+        "in_degree": 0,
+        "out_degree": 3,
+        "is_hub": false,
+        "cluster": "llm_agent_mechanism"
+      }
+    },
+    {
+      "title": "AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation",
+      "authors": [
+        "Qingyun Wu",
+        "Gagan Bansal",
+        "Jieyu Zhang",
+        "Yiran Wu",
+        "Shaokun Zhang",
+        "Erkang Zhu",
+        "Beibin Li",
+        "Li Jiang",
+        "Xiaoyun Zhang",
+        "Chi Wang"
+      ],
+      "year": 2023,
+      "journal": "arXiv",
+      "doi": "10.48550/arxiv.2308.08155",
+      "url": "https://arxiv.org/abs/2308.08155",
+      "abstract": "Open-source framework enabling next-generation LLM applications via multi-agent conversation, with customizable, conversable agents that can operate in modes employing various combinations of LLMs, human inputs, and tools.",
+      "citation_count": 147,
+      "sources_found_in": [
+        "openalex"
+      ],
+      "openalex_id": "W4385965642",
+      "arxiv_id": "2308.08155",
+      "found_via": "Q3",
+      "cluster": "llm_agent_mechanism",
+      "id": "paper_072",
+      "is_seed_paper": false,
+      "references": [
+        "paper_063",
+        "paper_064",
+        "paper_066"
+      ],
+      "cited_by": [
+        "paper_012",
+        "paper_014",
+        "paper_015",
+        "paper_016",
+        "paper_077",
+        "paper_078",
+        "paper_079",
+        "paper_080",
+        "paper_081",
+        "paper_082",
+        "paper_083",
+        "paper_084",
+        "paper_085",
+        "paper_086",
+        "paper_087",
+        "paper_088",
+        "paper_089",
+        "paper_091",
+        "paper_092",
+        "paper_093"
+      ],
+      "citation_network": {
+        "in_degree": 20,
+        "out_degree": 3,
+        "is_hub": true,
+        "cluster": "llm_agent_mechanism"
+      }
+    },
+    {
+      "title": "Self-Refine: Iterative Refinement with Self-Feedback",
+      "authors": [
+        "Aman Madaan",
+        "Niket Tandon",
+        "Prakhar Gupta",
+        "Skyler Hallinan",
+        "Luyu Gao",
+        "Sarah Wiegreffe",
+        "Uri Alon",
+        "Nouha Dziri",
+        "Shrimai Prabhumoye",
+        "Yiming Yang",
+        "Shashank Gupta",
+        "Bodhisattwa Prasad Majumder",
+        "Katherine Hermann",
+        "Sean Welleck",
+        "Amir Yazdanbakhsh",
+        "Peter Clark"
+      ],
+      "year": 2023,
+      "journal": "NeurIPS 2023 / arXiv",
+      "doi": null,
+      "url": "https://arxiv.org/abs/2303.17651",
+      "abstract": "Iterative refinement approach where language models generate initial output, provide feedback, and refine without requiring supervised training or additional learning phases.",
+      "citation_count": null,
+      "sources_found_in": [
+        "arxiv"
+      ],
+      "arxiv_id": "2303.17651",
+      "found_via": "Q3",
+      "cluster": "llm_agent_mechanism",
+      "id": "paper_073",
+      "is_seed_paper": false,
+      "references": [
+        "paper_063",
+        "paper_064",
+        "paper_066"
+      ],
+      "cited_by": [
+        "paper_068",
+        "paper_074",
+        "paper_075",
+        "paper_076",
+        "paper_077",
+        "paper_078",
+        "paper_079",
+        "paper_080",
+        "paper_081",
+        "paper_082",
+        "paper_083",
+        "paper_084",
+        "paper_085",
+        "paper_086",
+        "paper_087",
+        "paper_088",
+        "paper_089",
+        "paper_091",
+        "paper_092",
+        "paper_093"
+      ],
+      "citation_network": {
+        "in_degree": 20,
+        "out_degree": 3,
+        "is_hub": true,
+        "cluster": "llm_agent_mechanism"
+      }
+    },
+    {
+      "title": "CYCLE: Learning to Self-Refine the Code Generation",
+      "authors": [
+        "Yangruibo Ding",
+        "Marcus J. Min",
+        "Gail Kaiser",
+        "Baishakhi Ray"
+      ],
+      "year": 2024,
+      "journal": "arXiv (cs.SE)",
+      "doi": null,
+      "url": "https://arxiv.org/abs/2403.18746",
+      "abstract": "CYCLE framework enabling models to learn effective self-refinement based on test feedback, significantly improving both one-time generation quality and correction capabilities.",
+      "citation_count": null,
+      "sources_found_in": [
+        "arxiv"
+      ],
+      "arxiv_id": "2403.18746",
+      "found_via": "Q3",
+      "cluster": "llm_agent_mechanism",
+      "id": "paper_074",
+      "is_seed_paper": false,
+      "references": [
+        "paper_063",
+        "paper_064",
+        "paper_066",
+        "paper_069",
+        "paper_070",
+        "paper_073"
+      ],
+      "cited_by": [
+        "paper_076",
+        "paper_078",
+        "paper_079",
+        "paper_083",
+        "paper_084",
+        "paper_085",
+        "paper_086",
+        "paper_087",
+        "paper_089",
+        "paper_091",
+        "paper_092",
+        "paper_093"
+      ],
+      "citation_network": {
+        "in_degree": 12,
+        "out_degree": 6,
+        "is_hub": true,
+        "cluster": "llm_agent_mechanism"
+      }
+    },
+    {
+      "title": "An Empirical Study on Self-correcting Large Language Models for Data Science Code Generation",
+      "authors": [
+        "Thai Tang Quoc",
+        "Duc Ha Minh",
+        "Tho Quan Thanh",
+        "Anh Nguyen-Duc"
+      ],
+      "year": 2024,
+      "journal": "arXiv (cs.SE)",
+      "doi": null,
+      "url": "https://arxiv.org/abs/2408.15658",
+      "abstract": "Proposes CoT-SelfEvolve, which iteratively refines code using chain-of-thought guidance derived from execution feedback, targeting data science libraries like NumPy and Pandas.",
+      "citation_count": null,
+      "sources_found_in": [
+        "arxiv"
+      ],
+      "arxiv_id": "2408.15658",
+      "found_via": "Q3",
+      "cluster": "llm_agent_mechanism",
+      "id": "paper_075",
+      "is_seed_paper": false,
+      "references": [
+        "paper_063",
+        "paper_064",
+        "paper_066",
+        "paper_069",
+        "paper_070",
+        "paper_073"
+      ],
+      "cited_by": [
+        "paper_014",
+        "paper_015"
+      ],
+      "citation_network": {
+        "in_degree": 2,
+        "out_degree": 6,
+        "is_hub": false,
+        "cluster": "llm_agent_mechanism"
+      }
+    },
+    {
+      "title": "Can LLMs Correct Themselves? A Benchmark of Self-Correction in LLMs",
+      "authors": [
+        "Guiyao Tie",
+        "Zenghui Yuan",
+        "Zeli Zhao",
+        "Chaoran Hu",
+        "Tianhe Gu",
+        "Ruihang Zhang",
+        "et al."
+      ],
+      "year": 2025,
+      "journal": "arXiv (cs.CL)",
+      "doi": null,
+      "url": "https://arxiv.org/abs/2510.16062",
+      "abstract": "CorrectBench, a comprehensive benchmark evaluating self-correction strategies across reasoning tasks and code generation.",
+      "citation_count": null,
+      "sources_found_in": [
+        "arxiv"
+      ],
+      "arxiv_id": "2510.16062",
+      "found_via": "Q3",
+      "cluster": "llm_agent_mechanism",
+      "id": "paper_076",
+      "is_seed_paper": false,
+      "references": [
+        "paper_063",
+        "paper_064",
+        "paper_066",
+        "paper_069",
+        "paper_070",
+        "paper_073",
+        "paper_074"
+      ],
+      "cited_by": [],
+      "citation_network": {
+        "in_degree": 0,
+        "out_degree": 7,
+        "is_hub": false,
+        "cluster": "llm_agent_mechanism"
+      }
+    },
+    {
+      "title": "DS-Agent: Automated Data Science by Empowering LLMs with Case-Based Reasoning",
+      "authors": [
+        "Siyuan Guo",
+        "Cheng Deng",
+        "Ying Wen",
+        "Hechang Chen",
+        "Yi Chang",
+        "Jun Wang"
+      ],
+      "year": 2024,
+      "journal": "arXiv",
+      "doi": "10.48550/arxiv.2402.17453",
+      "url": "https://arxiv.org/abs/2402.17453",
+      "abstract": null,
+      "citation_count": 7,
+      "sources_found_in": [
+        "openalex"
+      ],
+      "openalex_id": "W4392271261",
+      "arxiv_id": "2402.17453",
+      "found_via": "Q5",
+      "cluster": "llm_agentic_automl",
+      "id": "paper_077",
+      "is_seed_paper": false,
+      "references": [
+        "paper_004",
+        "paper_064",
+        "paper_070",
+        "paper_072",
+        "paper_073",
+        "paper_090"
+      ],
+      "cited_by": [],
+      "citation_network": {
+        "in_degree": 0,
+        "out_degree": 6,
+        "is_hub": false,
+        "cluster": "llm_agentic_automl"
+      }
+    },
+    {
+      "title": "Automating Data-Driven Modeling and Analysis for Engineering Applications using Large Language Model Agents",
+      "authors": [
+        "Yang Liu",
+        "Zaid Abulawi",
+        "Abhiram Garimidi",
+        "Doyeong Lim"
+      ],
+      "year": 2025,
+      "journal": "arXiv (cs.LG)",
+      "doi": null,
+      "url": "https://arxiv.org/abs/2510.01398",
+      "abstract": "LLM agent pipeline for automating data-driven engineering modeling, evaluating multi-agent and ReAct-based single-agent frameworks; LLM-developed models match or exceed Bayesian optimized neural network performance on critical heat flux prediction benchmarks.",
+      "citation_count": 3,
+      "sources_found_in": [
+        "semantic_scholar"
+      ],
+      "arxiv_id": "2510.01398",
+      "found_via": "Q3",
+      "cluster": "llm_agentic_automl",
+      "id": "paper_078",
+      "is_seed_paper": false,
+      "references": [
+        "paper_004",
+        "paper_064",
+        "paper_070",
+        "paper_072",
+        "paper_073",
+        "paper_074",
+        "paper_088",
+        "paper_090"
+      ],
+      "cited_by": [],
+      "citation_network": {
+        "in_degree": 0,
+        "out_degree": 8,
+        "is_hub": false,
+        "cluster": "llm_agentic_automl"
+      }
+    },
+    {
+      "title": "DatawiseAgent: Notebook-Centric LLM Agent Framework",
+      "authors": [
+        "Ziming You",
+        "Yumiao Zhang",
+        "Dexuan Xu",
+        "Yiwei Lou",
+        "Yandong Yan",
+        "Wei Wang",
+        "Huaming Zhang",
+        "Yu Huang"
+      ],
+      "year": 2025,
+      "journal": "EMNLP 2025",
+      "doi": "10.18653/v1/2025.emnlp-main.58",
+      "url": "https://doi.org/10.18653/v1/2025.emnlp-main.58",
+      "abstract": null,
+      "citation_count": 2,
+      "sources_found_in": [
+        "openalex"
+      ],
+      "openalex_id": "W4416037123",
+      "found_via": "Q5",
+      "cluster": "llm_agentic_automl",
+      "id": "paper_079",
+      "is_seed_paper": false,
+      "references": [
+        "paper_004",
+        "paper_064",
+        "paper_070",
+        "paper_072",
+        "paper_073",
+        "paper_074",
+        "paper_088",
+        "paper_090"
+      ],
+      "cited_by": [],
+      "citation_network": {
+        "in_degree": 0,
+        "out_degree": 8,
+        "is_hub": false,
+        "cluster": "llm_agentic_automl"
+      }
+    },
+    {
+      "title": "DiscoveryBench: Towards Data-Driven Discovery with Large Language Models",
+      "authors": [
+        "Bodhisattwa Prasad Majumder",
+        "Harshit Surana",
+        "Dhruv Agarwal",
+        "Bhavana Dalvi",
+        "Abhijeetsingh Meena",
+        "et al."
+      ],
+      "year": 2024,
+      "journal": "arXiv",
+      "doi": "10.48550/arxiv.2407.01725",
+      "url": "https://arxiv.org/abs/2407.01725",
+      "abstract": null,
+      "citation_count": 2,
+      "sources_found_in": [
+        "openalex"
+      ],
+      "openalex_id": "W4400373784",
+      "arxiv_id": "2407.01725",
+      "found_via": "Q5",
+      "cluster": "llm_agentic_automl",
+      "id": "paper_080",
+      "is_seed_paper": false,
+      "references": [
+        "paper_004",
+        "paper_064",
+        "paper_070",
+        "paper_072",
+        "paper_073",
+        "paper_090"
+      ],
+      "cited_by": [],
+      "citation_network": {
+        "in_degree": 0,
+        "out_degree": 6,
+        "is_hub": false,
+        "cluster": "llm_agentic_automl"
+      }
+    },
+    {
+      "title": "Large Language Models Synergize with Automated Machine Learning",
+      "authors": [
+        "Jinglue Xu",
+        "Jialong Li",
+        "Zhen Liu",
+        "Nagar Anthel Venkatesh Suryanarayanan",
+        "Guoyuan Zhou",
+        "Jia Guo",
+        "Hitoshi Iba",
+        "Kenji Tei"
+      ],
+      "year": 2024,
+      "journal": "arXiv",
+      "doi": "10.48550/arxiv.2405.03727",
+      "url": "https://arxiv.org/abs/2405.03727",
+      "abstract": null,
+      "citation_count": 1,
+      "sources_found_in": [
+        "openalex"
+      ],
+      "openalex_id": "W4396813455",
+      "arxiv_id": "2405.03727",
+      "found_via": "Q5",
+      "cluster": "llm_agentic_automl",
+      "id": "paper_081",
+      "is_seed_paper": false,
+      "references": [
+        "paper_004",
+        "paper_064",
+        "paper_070",
+        "paper_072",
+        "paper_073",
+        "paper_090"
+      ],
+      "cited_by": [],
+      "citation_network": {
+        "in_degree": 0,
+        "out_degree": 6,
+        "is_hub": false,
+        "cluster": "llm_agentic_automl"
+      }
+    },
+    {
+      "title": "SELA: Tree-Search Enhanced LLM Agents for Automated Machine Learning",
+      "authors": [
+        "Yizhou Chi",
+        "Yizhang Lin",
+        "Sirui Hong",
+        "Duyi Pan",
+        "Yaying Fei",
+        "Guanghao Mei",
+        "Bangbang Liu",
+        "Tianqi Pang",
+        "Jacky Kwok",
+        "Ceyao Zhang",
+        "Bang Liu",
+        "Chenglin Wu"
+      ],
+      "year": 2024,
+      "journal": "arXiv (cs.AI)",
+      "doi": null,
+      "url": "https://arxiv.org/abs/2410.17238",
+      "abstract": "Agent-based AutoML system leveraging Monte Carlo Tree Search to optimize pipeline configurations and achieve 65-80% win rates against baselines.",
+      "citation_count": null,
+      "sources_found_in": [
+        "arxiv"
+      ],
+      "arxiv_id": "2410.17238",
+      "found_via": "Q5",
+      "cluster": "llm_agentic_automl",
+      "id": "paper_082",
+      "is_seed_paper": false,
+      "references": [
+        "paper_004",
+        "paper_064",
+        "paper_070",
+        "paper_072",
+        "paper_073",
+        "paper_090"
+      ],
+      "cited_by": [],
+      "citation_network": {
+        "in_degree": 0,
+        "out_degree": 6,
+        "is_hub": false,
+        "cluster": "llm_agentic_automl"
+      }
+    },
+    {
+      "title": "AutoML-Agent: A Multi-Agent LLM Framework for Full-Pipeline AutoML",
+      "authors": [
+        "Patara Trirat",
+        "Wonyong Jeong",
+        "Sung Ju Hwang"
+      ],
+      "year": 2025,
+      "journal": "arXiv (cs.LG)",
+      "doi": null,
+      "url": "https://arxiv.org/abs/2410.02958",
+      "abstract": "Proposes multi-agent framework with retrieval-augmented planning and parallel sub-task execution achieving higher automation success across diverse datasets and domains.",
+      "citation_count": null,
+      "sources_found_in": [
+        "arxiv"
+      ],
+      "arxiv_id": "2410.02958",
+      "found_via": "Q5",
+      "cluster": "llm_agentic_automl",
+      "id": "paper_083",
+      "is_seed_paper": false,
+      "references": [
+        "paper_004",
+        "paper_064",
+        "paper_070",
+        "paper_072",
+        "paper_073",
+        "paper_074",
+        "paper_088",
+        "paper_090"
+      ],
+      "cited_by": [],
+      "citation_network": {
+        "in_degree": 0,
+        "out_degree": 8,
+        "is_hub": false,
+        "cluster": "llm_agentic_automl"
+      }
+    },
+    {
+      "title": "MLZero: A Multi-Agent System for End-to-end Machine Learning Automation",
+      "authors": [
+        "Haoyang Fang",
+        "Boran Han",
+        "Nick Erickson",
+        "Xiyuan Zhang",
+        "Su Zhou",
+        "Anirudh Dagar",
+        "Jiani Zhang",
+        "Ali Caner Turkmen",
+        "Cuixiong Hu",
+        "Huzefa Rangwala",
+        "Ying Nian Wu",
+        "Bernie Wang",
+        "George Karypis"
+      ],
+      "year": 2025,
+      "journal": "arXiv (cs.MA)",
+      "doi": null,
+      "url": "https://arxiv.org/abs/2505.13941",
+      "abstract": "Framework leveraging LLMs for comprehensive ML automation across multimodal data with minimal human input, incorporating memory mechanisms to mitigate code hallucination issues and achieving a success rate of 0.92 (+263.6%) on a multimodal benchmark.",
+      "citation_count": null,
+      "sources_found_in": [
+        "arxiv"
+      ],
+      "arxiv_id": "2505.13941",
+      "found_via": "Q5",
+      "cluster": "llm_agentic_automl",
+      "id": "paper_084",
+      "is_seed_paper": false,
+      "references": [
+        "paper_004",
+        "paper_064",
+        "paper_070",
+        "paper_072",
+        "paper_073",
+        "paper_074",
+        "paper_088",
+        "paper_090"
+      ],
+      "cited_by": [],
+      "citation_network": {
+        "in_degree": 0,
+        "out_degree": 8,
+        "is_hub": false,
+        "cluster": "llm_agentic_automl"
+      }
+    },
+    {
+      "title": "KompeteAI: Accelerated Autonomous Multi-Agent System for End-to-End Pipeline Generation for Machine Learning Problems",
+      "authors": [
+        "Stepan Kulibaba",
+        "Artem Dzhalilov",
+        "Roman Pakhomov",
+        "Oleg Svidchenko",
+        "Alexander Gasnikov",
+        "Aleksei Shpilman"
+      ],
+      "year": 2025,
+      "journal": "arXiv (cs.AI)",
+      "doi": null,
+      "url": "https://arxiv.org/abs/2508.10177",
+      "abstract": "AutoML framework addressing exploration and execution limitations through solution merging, retrieval-augmented generation, and predictive scoring. Accelerates pipeline evaluation 6.9 times and achieves state-of-the-art performance on multiple benchmarks.",
+      "citation_count": null,
+      "sources_found_in": [
+        "arxiv"
+      ],
+      "arxiv_id": "2508.10177",
+      "found_via": "Q5",
+      "cluster": "llm_agentic_automl",
+      "id": "paper_085",
+      "is_seed_paper": false,
+      "references": [
+        "paper_004",
+        "paper_064",
+        "paper_070",
+        "paper_072",
+        "paper_073",
+        "paper_074",
+        "paper_088",
+        "paper_090"
+      ],
+      "cited_by": [],
+      "citation_network": {
+        "in_degree": 0,
+        "out_degree": 8,
+        "is_hub": false,
+        "cluster": "llm_agentic_automl"
+      }
+    },
+    {
+      "title": "AutoIAD: Manager-Driven Multi-Agent Collaboration for Automated Industrial Anomaly Detection",
+      "authors": [
+        "Dongwei Ji",
+        "Bingzhang Hu",
+        "Yi Zhou"
+      ],
+      "year": 2025,
+      "journal": "arXiv (cs.CV)",
+      "doi": null,
+      "url": "https://arxiv.org/abs/2508.05503",
+      "abstract": "Multi-agent orchestration system with specialized sub-agents coordinated by a manager agent, significantly outperforming existing general-purpose agentic collaboration frameworks while reducing hallucination through iterative refinement.",
+      "citation_count": null,
+      "sources_found_in": [
+        "arxiv"
+      ],
+      "arxiv_id": "2508.05503",
+      "found_via": "Q5",
+      "cluster": "llm_agentic_automl",
+      "id": "paper_086",
+      "is_seed_paper": false,
+      "references": [
+        "paper_004",
+        "paper_064",
+        "paper_070",
+        "paper_072",
+        "paper_073",
+        "paper_074",
+        "paper_088",
+        "paper_090"
+      ],
+      "cited_by": [],
+      "citation_network": {
+        "in_degree": 0,
+        "out_degree": 8,
+        "is_hub": false,
+        "cluster": "llm_agentic_automl"
+      }
+    },
+    {
+      "title": "Agentomics: Agentic System for Biomedical ML Tasks",
+      "authors": [
+        "Martinek",
+        "Gariboldi",
+        "Tzimotoudis",
+        "Galea",
+        "et al."
+      ],
+      "year": 2026,
+      "journal": "bioRxiv",
+      "doi": "10.64898/2026.01.27.702049",
+      "url": "https://doi.org/10.64898/2026.01.27.702049",
+      "abstract": null,
+      "citation_count": null,
+      "sources_found_in": [
+        "openalex"
+      ],
+      "openalex_id": "W7126266874",
+      "found_via": "Q5",
+      "cluster": "llm_agentic_automl",
+      "id": "paper_087",
+      "is_seed_paper": false,
+      "references": [
+        "paper_004",
+        "paper_064",
+        "paper_070",
+        "paper_072",
+        "paper_073",
+        "paper_074",
+        "paper_088",
+        "paper_089",
+        "paper_090",
+        "paper_091"
+      ],
+      "cited_by": [],
+      "citation_network": {
+        "in_degree": 0,
+        "out_degree": 10,
+        "is_hub": false,
+        "cluster": "llm_agentic_automl"
+      }
+    },
+    {
+      "title": "MLE-bench: Evaluating Machine Learning Agents on Machine Learning Engineering",
+      "authors": [
+        "Jun Shern Chan",
+        "Neil Chowdhury",
+        "Oliver Jaffe",
+        "James Aung",
+        "Dane Sherburn",
+        "Evan Mays",
+        "Giulio Starace",
+        "Kevin Liu",
+        "Leon Maksin",
+        "Tejal Patwardhan",
+        "Lilian Weng",
+        "Aleksander Madry"
+      ],
+      "year": 2024,
+      "journal": "arXiv (cs.CL)",
+      "doi": null,
+      "url": "https://arxiv.org/abs/2410.07095",
+      "abstract": "Benchmark using 75 Kaggle ML engineering competitions. OpenAI's o1-preview with AIDE scaffolding achieves at least the level of a Kaggle bronze medal in 16.9% of competitions.",
+      "citation_count": null,
+      "sources_found_in": [
+        "arxiv"
+      ],
+      "arxiv_id": "2410.07095",
+      "found_via": "Q5",
+      "cluster": "llm_agentic_automl",
+      "id": "paper_088",
+      "is_seed_paper": false,
+      "references": [
+        "paper_004",
+        "paper_064",
+        "paper_070",
+        "paper_072",
+        "paper_073",
+        "paper_090"
+      ],
+      "cited_by": [
+        "paper_078",
+        "paper_079",
+        "paper_083",
+        "paper_084",
+        "paper_085",
+        "paper_086",
+        "paper_087",
+        "paper_089",
+        "paper_091",
+        "paper_092",
+        "paper_093"
+      ],
+      "citation_network": {
+        "in_degree": 11,
+        "out_degree": 6,
+        "is_hub": true,
+        "cluster": "llm_agentic_automl"
+      }
+    },
+    {
+      "title": "AIDE: AI-Driven Exploration in the Space of Code",
+      "authors": [
+        "Zhengyao Jiang",
+        "Dominik Schmidt",
+        "Dhruv Srikanth",
+        "Dixing Xu",
+        "Ian Kaplan",
+        "Deniss Jacenko",
+        "Yuxiang Wu"
+      ],
+      "year": 2025,
+      "journal": "arXiv (cs.AI)",
+      "doi": null,
+      "url": "https://arxiv.org/abs/2502.13138",
+      "abstract": "LLM-powered ML engineering agent framing the task as code optimization and conducting tree search in the space of potential solutions.",
+      "citation_count": null,
+      "sources_found_in": [
+        "arxiv"
+      ],
+      "arxiv_id": "2502.13138",
+      "found_via": "Q5",
+      "cluster": "llm_agentic_automl",
+      "id": "paper_089",
+      "is_seed_paper": false,
+      "references": [
+        "paper_004",
+        "paper_064",
+        "paper_070",
+        "paper_072",
+        "paper_073",
+        "paper_074",
+        "paper_088",
+        "paper_090"
+      ],
+      "cited_by": [
+        "paper_087"
+      ],
+      "citation_network": {
+        "in_degree": 1,
+        "out_degree": 8,
+        "is_hub": false,
+        "cluster": "llm_agentic_automl"
+      }
+    },
+    {
+      "title": "MLAgentBench: Evaluating Language Agents on Machine Learning Experimentation",
+      "authors": [
+        "Qian Huang",
+        "Jian Vora",
+        "Percy Liang",
+        "Jure Leskovec"
+      ],
+      "year": 2023,
+      "journal": "arXiv (cs.LG)",
+      "doi": null,
+      "url": "https://arxiv.org/abs/2310.03302",
+      "abstract": "Benchmark featuring 13 ML experimentation tasks. A Claude v3 Opus agent achieves 37.5% average success rate with highly variable performance across task types.",
+      "citation_count": null,
+      "sources_found_in": [
+        "arxiv"
+      ],
+      "arxiv_id": "2310.03302",
+      "found_via": "Q5",
+      "cluster": "llm_agentic_automl",
+      "id": "paper_090",
+      "is_seed_paper": false,
+      "references": [
+        "paper_004",
+        "paper_064"
+      ],
+      "cited_by": [
+        "paper_077",
+        "paper_078",
+        "paper_079",
+        "paper_080",
+        "paper_081",
+        "paper_082",
+        "paper_083",
+        "paper_084",
+        "paper_085",
+        "paper_086",
+        "paper_087",
+        "paper_088",
+        "paper_089",
+        "paper_091",
+        "paper_092",
+        "paper_093"
+      ],
+      "citation_network": {
+        "in_degree": 16,
+        "out_degree": 2,
+        "is_hub": true,
+        "cluster": "llm_agentic_automl"
+      }
+    },
+    {
+      "title": "AI Research Agents for Machine Learning: Search, Exploration, and Generalization in MLE-bench",
+      "authors": [
+        "Edan Toledo",
+        "Karen Hambardzumyan",
+        "Martin Josifoski",
+        "et al."
+      ],
+      "year": 2025,
+      "journal": "arXiv (cs.AI)",
+      "doi": null,
+      "url": "https://arxiv.org/abs/2507.02554",
+      "abstract": "Examines search policies (Greedy, MCTS, Evolutionary) for agent optimization. Best configuration increases success rate of achieving a Kaggle medal from 39.6% to 47.7%.",
+      "citation_count": null,
+      "sources_found_in": [
+        "arxiv"
+      ],
+      "arxiv_id": "2507.02554",
+      "found_via": "Q5",
+      "cluster": "llm_agentic_automl",
+      "id": "paper_091",
+      "is_seed_paper": false,
+      "references": [
+        "paper_004",
+        "paper_064",
+        "paper_070",
+        "paper_072",
+        "paper_073",
+        "paper_074",
+        "paper_088",
+        "paper_090"
+      ],
+      "cited_by": [
+        "paper_087"
+      ],
+      "citation_network": {
+        "in_degree": 1,
+        "out_degree": 8,
+        "is_hub": false,
+        "cluster": "llm_agentic_automl"
+      }
+    },
+    {
+      "title": "ArchPilot: A Proxy-Guided Multi-Agent Approach for Machine Learning Engineering",
+      "authors": [
+        "Zhuowen Yuan",
+        "Tao Liu",
+        "Yang Yang",
+        "Yang Wang",
+        "Feng Qi",
+        "Kaushik Rangadurai",
+        "Bo Li",
+        "Shuang Yang"
+      ],
+      "year": 2025,
+      "journal": "arXiv (cs.AI)",
+      "doi": null,
+      "url": "https://arxiv.org/abs/2511.03985",
+      "abstract": "Multi-agent system using proxy-based evaluation and MCTS. Outperforms AIDE and ML-Master by prioritizing high-potential candidates with minimal reliance on expensive full training runs.",
+      "citation_count": null,
+      "sources_found_in": [
+        "arxiv"
+      ],
+      "arxiv_id": "2511.03985",
+      "found_via": "Q5",
+      "cluster": "llm_agentic_automl",
+      "id": "paper_092",
+      "is_seed_paper": false,
+      "references": [
+        "paper_004",
+        "paper_064",
+        "paper_070",
+        "paper_072",
+        "paper_073",
+        "paper_074",
+        "paper_088",
+        "paper_090"
+      ],
+      "cited_by": [],
+      "citation_network": {
+        "in_degree": 0,
+        "out_degree": 8,
+        "is_hub": false,
+        "cluster": "llm_agentic_automl"
+      }
+    },
+    {
+      "title": "Empowering Time Series Forecasting with LLM-Agents",
+      "authors": [
+        "Chin-Chia Michael Yeh",
+        "Vivian Lai",
+        "Uday Singh Saini",
+        "Xiran Fan",
+        "Yujie Fan",
+        "Junpeng Wang",
+        "Xin Dai",
+        "Yan Zheng"
+      ],
+      "year": 2025,
+      "journal": "arXiv (cs.LG)",
+      "doi": null,
+      "url": "https://arxiv.org/abs/2508.04231",
+      "abstract": "DCATS, a data-centric agent leveraging LLMs for AutoML on time series, achieving average 6% error reduction through data quality improvements rather than architectural changes.",
+      "citation_count": null,
+      "sources_found_in": [
+        "arxiv"
+      ],
+      "arxiv_id": "2508.04231",
+      "found_via": "Q5",
+      "cluster": "llm_agentic_automl",
+      "id": "paper_093",
+      "is_seed_paper": false,
+      "references": [
+        "paper_004",
+        "paper_064",
+        "paper_070",
+        "paper_072",
+        "paper_073",
+        "paper_074",
+        "paper_088",
+        "paper_090"
+      ],
+      "cited_by": [],
+      "citation_network": {
+        "in_degree": 0,
+        "out_degree": 8,
+        "is_hub": false,
+        "cluster": "llm_agentic_automl"
+      }
+    }
+  ]
+}

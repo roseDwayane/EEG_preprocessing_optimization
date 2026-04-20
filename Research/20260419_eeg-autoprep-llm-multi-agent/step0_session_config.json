@@ -1,0 +1,49 @@
+{
+  "session_id": "20260419",
+  "topic": "EEG-AutoPrep: A Multi-Agent LLM Framework for Automated EEG Preprocessing Pipeline Design via Conditional CASH Optimization",
+  "topic_original": "EEG-AutoPrep: A Multi-Agent LLM Framework for Automated EEG Preprocessing Pipeline Design via Conditional CASH Optimization — Integrating Data Inspection, Pipeline Architecting, and Reflective Critique for BCI Decoding",
+  "topic_slug": "eeg-autoprep-llm-multi-agent",
+  "timestamp": "2026-04-19T00:00:00+08:00",
+  "current_step": 3,
+  "pico": {
+    "population": "EEG datasets for BCI decoding tasks (motor imagery, P300, SSVEP, ERP, emotion recognition); heterogeneous recording conditions across subjects, sessions, and hardware",
+    "intervention": "Multi-agent LLM framework (EEG-AutoPrep) that automates EEG preprocessing pipeline design through (1) Data Inspection agent, (2) Pipeline Architect agent, and (3) Reflective Critique agent, formulated as a Conditional CASH (Combined Algorithm Selection and Hyperparameter) optimization problem",
+    "comparison": "Fixed/expert-designed preprocessing pipelines (e.g., PREP, HAPPE, Autoreject); classical AutoML systems (Auto-sklearn, TPOT, Hyperopt) without LLM reasoning; single-agent LLM code generators; random/grid search over preprocessing hyperparameters",
+    "outcome": "BCI decoding accuracy/kappa, signal-to-noise ratio, artifact removal quality, pipeline search efficiency (wall-clock, API calls), generalization across datasets/subjects, reproducibility and interpretability of generated pipelines",
+    "setting": "Offline BCI benchmarks and public EEG corpora (BCI Competition IV, PhysioNet, TUH EEG, Lee2019); simulation and real-world recordings; LLM-driven AutoML research context",
+    "timeframe": "2020-2026 (with emphasis on 2023-2026 for LLM-agent literature)"
+  },
+  "source_urls": [],
+  "queries": [
+    {
+      "id": "Q1",
+      "strategy": "Core terms + Population",
+      "query": "(EEG OR electroencephalography) AND (\"automated preprocessing\" OR \"automatic pipeline\" OR \"pipeline optimization\") AND (BCI OR \"brain-computer interface\" OR \"brain computer interface\")",
+      "rationale": "Direct hit on the primary topic — finds work on automated EEG preprocessing pipelines in BCI settings / 直接命中核心主題，鎖定 BCI 脈絡下的自動化 EEG 前處理流程研究"
+    },
+    {
+      "id": "Q2",
+      "strategy": "Synonyms + Alternative terminology",
+      "query": "(\"AutoML\" OR \"automated machine learning\" OR \"CASH\" OR \"combined algorithm selection and hyperparameter\") AND (EEG OR \"biomedical signal\" OR \"time-series\") AND (preprocessing OR \"artifact removal\" OR \"artifact rejection\" OR ICA)",
+      "rationale": "Catches papers using AutoML/CASH terminology — many authors frame EEG preprocessing as a hyperparameter-optimization problem without using the term 'preprocessing pipeline' / 擷取使用 AutoML、CASH 等替代術語的文獻，許多作者將 EEG 前處理視為超參數最佳化問題"
+    },
+    {
+      "id": "Q3",
+      "strategy": "Mechanism + Theoretical basis",
+      "query": "(\"large language model\" OR LLM OR \"LLM agent\" OR \"multi-agent\") AND (\"code generation\" OR \"pipeline synthesis\" OR \"self-refine\" OR \"reflection\" OR \"tool use\") AND (\"scientific workflow\" OR \"data science\" OR \"machine learning pipeline\")",
+      "rationale": "Finds the mechanistic basis — multi-agent LLM reasoning, reflection/self-critique, and tool-augmented code generation that the proposed framework builds on / 找出方法論基礎：多代理 LLM 推理、反思式自我批判、工具增強程式碼生成等核心機制"
+    },
+    {
+      "id": "Q4",
+      "strategy": "Methodology + Study design",
+      "query": "(EEG OR MEG) AND (\"deep learning\" OR \"convolutional neural network\" OR \"EEGNet\" OR \"transformer\") AND (\"motor imagery\" OR \"P300\" OR \"SSVEP\" OR \"emotion recognition\") AND (benchmark OR \"cross-subject\" OR \"cross-session\" OR generalization)",
+      "rationale": "Targets rigorous BCI decoding benchmarks — essential for evaluating whether automated preprocessing actually improves downstream accuracy / 鎖定嚴謹的 BCI 解碼基準研究，用於驗證自動化前處理是否真能提升下游準確度"
+    },
+    {
+      "id": "Q5",
+      "strategy": "Cross-disciplinary + Adjacent fields",
+      "query": "(\"LLM agent\" OR \"autonomous agent\" OR \"agentic AI\") AND (\"AutoML\" OR \"data-centric\" OR \"data cleaning\" OR \"data preparation\") AND (\"pipeline\" OR \"workflow\" OR \"code\") AND (benchmark OR evaluation)",
+      "rationale": "Broadens to adjacent fields — LLM-agent-based AutoML for tabular/vision data provides transferable architectures (planner-critic, ReAct, Reflexion) that EEG-AutoPrep can borrow from / 擴展至相鄰領域：表格/影像資料的 LLM agent AutoML，其 planner-critic、ReAct、Reflexion 架構可遷移至 EEG-AutoPrep"
+    }
+  ]
+}
